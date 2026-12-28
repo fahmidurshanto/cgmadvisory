@@ -43,7 +43,7 @@ export default function HeroHeadline() {
             alt="Singapore Financial District Skyline"
             fill
             priority
-            className="object-cover object-center scale-105 transition-opacity duration-500"
+            className="object-contain object-center bg-[#eef6f3] transition-opacity duration-500"
           />
 
           {/* Clear transparent soft gradient layers */}

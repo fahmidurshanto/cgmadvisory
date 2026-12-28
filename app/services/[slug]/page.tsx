@@ -9,14 +9,14 @@ interface Props {
 
 const serviceThumbnailMap: Record<string, { image: string; statBadge: string }> = {
   "business-advisory": {
-    image: "/slides/service-1-business-advisory.jpg",
+    image: "/services/business-advisory-client.jpg",
     statBadge: "Singapore & Regional Market Expansion",
   },
-  "legal-advisory": {
+  "legal-advisory-documentation-support": {
     image: "/slides/service-2-legal-advisory.jpg",
     statBadge: "Solicitor Panel Backed Documentation",
   },
-  "corporate-secretarial": {
+  "corporate-secretarial-services": {
     image: "/slides/service-3-corporate-secretarial.png",
     statBadge: "ACRA Statutory Compliance & Governance",
   },
@@ -24,23 +24,23 @@ const serviceThumbnailMap: Record<string, { image: string; statBadge: string }> 
     image: "/slides/service-4-corporate-structuring.jpg",
     statBadge: "Singapore Company Incorporation",
   },
-  "corporate-finance": {
-    image: "/slides/service-5-corporate-finance.jpg",
+  "corporate-finance-advisory": {
+    image: "/services/corporate-finance-client.jpg",
     statBadge: "Cash Flow & Capital Allocation",
   },
-  "fundraising": {
-    image: "/slides/service-6-fundraising.jpg",
+  "fundraising-capital-structuring": {
+    image: "/services/fundraising-client.jpg",
     statBadge: "Debt, Equity & Private Capital Advisory",
   },
-  "valuation-due-diligence": {
-    image: "/slides/service-7-valuation.jpg",
+  "valuation-advisory": {
+    image: "/services/valuation-client.jpg",
     statBadge: "DCF & Valuation Modeling",
   },
-  "tax-accounting-coordination": {
-    image: "/slides/service-8-tax-coordination.jpg",
+  "tax-coordination": {
+    image: "/services/tax-coordination-client.jpg",
     statBadge: "IRAS Alignment & Tax Agents Liaison",
   },
-  "event-management": {
+  "event-planning-management": {
     image: "/slides/service-9-event-management.jpg",
     statBadge: "AGMs, Investor Days & Executive Summits",
   },
@@ -72,7 +72,7 @@ export default async function ServiceDetailPage({ params }: Props) {
   }
 
   const media = serviceThumbnailMap[service.slug] || {
-    image: "/slides/service-1-business-advisory.jpg",
+    image: "/services/business-advisory-client.jpg",
     statBadge: "Corporate Advisory",
   };
 

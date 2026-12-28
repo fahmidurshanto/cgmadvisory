@@ -37,7 +37,7 @@ const iconMap: Record<string, React.ElementType> = {
 // Real curated high-resolution images for each of the 9 services
 const slideMedia = [
   {
-    image: "/slides/service-1-business-advisory.jpg",
+    image: "/slides/business-advisory-client.jpg",
     statBadge: "Singapore & Regional Market Expansion",
   },
   {
@@ -45,7 +45,7 @@ const slideMedia = [
     statBadge: "Solicitor Panel Backed Documentation",
   },
   {
-    image: "/slides/service-3-corporate-secretarial.png",
+    image: "/slides/corporate-secretarial-client.jpg",
     statBadge: "ACRA Statutory Compliance & Governance",
   },
   {
@@ -57,7 +57,7 @@ const slideMedia = [
     statBadge: "Cash Flow & Capital Allocation",
   },
   {
-    image: "/slides/service-6-fundraising.jpg",
+    image: "/slides/fundraising-client.jpg",
     statBadge: "Debt, Equity & Private Capital Advisory",
   },
   {
@@ -136,9 +136,9 @@ export default function HeroSlider() {
           <AnimatePresence mode="popLayout">
             <motion.div
               key={currentIndex}
-              initial={{ opacity: 0, scale: 1.06 }}
-              animate={{ opacity: 1, scale: 1.01 }}
-              exit={{ opacity: 0, scale: 1.03 }}
+              initial={{ opacity: 0, scale: 1 }}
+              animate={{ opacity: 1, scale: 1 }}
+              exit={{ opacity: 0, scale: 1 }}
               transition={{ duration: 0.7, ease: [0.25, 0.1, 0.25, 1.0] }}
               className="absolute inset-0 w-full h-full"
             >
@@ -147,7 +147,7 @@ export default function HeroSlider() {
                 alt={currentService.title}
                 fill
                 priority
-                className="object-cover object-center"
+                className="object-contain object-center"
               />
               <div className="absolute inset-0 bg-gradient-to-r from-slate-900/60 via-slate-900/25 to-transparent" />
               <div className="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-transparent to-transparent pointer-events-none" />
@@ -214,7 +214,7 @@ export default function HeroSlider() {
                 alt={currentService.title}
                 fill
                 priority
-                className="object-cover object-center"
+                className="object-contain object-center"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/40 to-transparent" />
             </motion.div>
@@ -332,7 +332,7 @@ export default function HeroSlider() {
                       src={mediaItem.image}
                       alt={service.title}
                       fill
-                      className="object-cover"
+                      className="object-contain bg-slate-100"
                     />
 
                     <div className="absolute inset-0 bg-gradient-to-t from-slate-950/95 via-slate-900/60 to-transparent" />

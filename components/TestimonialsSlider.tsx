@@ -138,7 +138,7 @@ export default function TestimonialsSlider() {
                           src={t.avatar}
                           alt={t.name}
                           fill
-                          className="object-cover object-center"
+                          className="object-contain object-center bg-slate-100"
                         />
                       </div>
                     ) : (

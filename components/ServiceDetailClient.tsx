@@ -47,7 +47,7 @@ export default function ServiceDetailClient({ service, media }: Props) {
       <section className="relative text-white py-20 lg:py-28 overflow-hidden">
         {/* Photographic Background Image with slow zoom transition */}
         <motion.div
-          initial={{ scale: 1.1 }}
+          initial={{ scale: 1 }}
           animate={{ scale: 1 }}
           transition={{ duration: 1.2, ease: "easeOut" }}
           className="absolute inset-0 w-full h-full"
@@ -57,7 +57,7 @@ export default function ServiceDetailClient({ service, media }: Props) {
             alt={service.title}
             fill
             priority
-            className="object-cover object-center"
+            className="object-contain object-center"
           />
         </motion.div>
 
@@ -175,12 +175,12 @@ export default function ServiceDetailClient({ service, media }: Props) {
               transition={{ duration: 0.6 }}
               className="lg:col-span-5"
             >
-              <div className="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white bg-slate-100 aspect-[4/3] group">
+              <div className="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white bg-[#eef6f3] aspect-[4/3] group">
                 <Image
                   src={media.image}
                   alt={service.title}
                   fill
-                  className="object-cover object-center group-hover:scale-108 transition-transform duration-700"
+                  className="object-contain object-center"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-transparent to-transparent" />
                 <div className="absolute bottom-5 left-5 right-5 text-white">

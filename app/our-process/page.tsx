@@ -37,7 +37,7 @@ const processOrbConfigs = [
     step: "03",
     shortLabel: "Execution",
     subLabel: "Solicitor-Backed",
-    color: "#0ea5e9", // Cerulean Blue
+    color: "#12805f", // Cerulean Blue
     icon: Cog,
   },
   {
@@ -170,12 +170,12 @@ export default function OurProcessPage() {
                 color: "#ffffff"
               }}
             >
-              <span className="text-xs font-mono font-bold text-sky-200 mb-0.5">STAGE 03</span>
+              <span className="text-xs font-mono font-bold text-[#d9a184] mb-0.5">STAGE 03</span>
               <Cog className="w-5 h-5 mb-1 text-white/90" />
               <span className="text-sm sm:text-base font-extrabold tracking-tight leading-tight">
                 {processOrbConfigs[2].shortLabel}
               </span>
-              <span className="text-[10px] text-sky-100 mt-0.5 font-medium">
+              <span className="text-[10px] text-[#f3ddd2] mt-0.5 font-medium">
                 {processOrbConfigs[2].subLabel}
               </span>
             </motion.button>

@@ -40,7 +40,7 @@ const pillarColorMap: Record<string, { color: string; bgSoft: string; badge: str
   },
   "one-firm-end-to-end": {
     color: "#0ea5e9", // Cerulean Blue
-    bgSoft: "bg-sky-50/70",
+    bgSoft: "bg-[#eef6f3]",
     badge: "Integrated Synergy"
   },
   "singapore-based-knowledge": {

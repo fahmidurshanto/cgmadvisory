@@ -206,7 +206,7 @@ export default function WhyChooseSection() {
               <span className="text-sm sm:text-base font-extrabold tracking-tight leading-tight">
                 {orbConfigs[2].shortLabel}
               </span>
-              <span className="text-[10px] text-sky-100 mt-0.5 font-medium">
+              <span className="text-[10px] text-[#f3ddd2] mt-0.5 font-medium">
                 {orbConfigs[2].subLabel}
               </span>
             </motion.button>
