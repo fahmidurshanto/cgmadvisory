@@ -23,7 +23,7 @@ const processOrbConfigs = [
     step: "01",
     shortLabel: "Consultation",
     subLabel: "Discovery & Needs",
-    color: "#024a86", // Deep Cobalt Navy
+    color: "#0a5c4d", // Deep Cobalt Navy
     icon: MessageSquare,
   },
   {
@@ -44,7 +44,7 @@ const processOrbConfigs = [
     step: "04",
     shortLabel: "Delivery",
     subLabel: "Turnkey Finalization",
-    color: "#d97706", // Polished Amber Gold
+    color: "#a05f43", // Polished Amber Gold
     icon: CheckCircle,
   },
 ];
@@ -60,11 +60,11 @@ export default function OurProcessPage() {
       {/* 1. Header Banner */}
       <section className="bg-white py-16 lg:py-20 text-center relative overflow-hidden">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4">
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-800 text-xs font-bold uppercase tracking-wider shadow-sm">
-            <Sparkles className="w-3.5 h-3.5 text-amber-600" />
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#b87355]/10 border border-[#b87355]/30 text-[#6b3e2d] text-xs font-bold uppercase tracking-wider shadow-sm">
+            <Sparkles className="w-3.5 h-3.5 text-[#a05f43]" />
             Predictable · Transparent · Robust
           </div>
-          <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black text-[#07162c] tracking-tight">
+          <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black text-[#04231e] tracking-tight">
             Our Process
           </h1>
           <p className="mt-4 text-base sm:text-lg text-slate-600 max-w-2xl mx-auto font-normal leading-relaxed">
@@ -116,12 +116,12 @@ export default function OurProcessPage() {
                 color: "#ffffff"
               }}
             >
-              <span className="text-xs font-mono font-bold text-amber-300 mb-0.5">STAGE 01</span>
+              <span className="text-xs font-mono font-bold text-[#d9a184] mb-0.5">STAGE 01</span>
               <MessageSquare className="w-5 h-5 mb-1 text-white/90" />
               <span className="text-sm sm:text-base font-extrabold tracking-tight leading-tight">
                 {processOrbConfigs[0].shortLabel}
               </span>
-              <span className="text-[10px] text-blue-200 mt-0.5 font-medium">
+              <span className="text-[10px] text-emerald-200 mt-0.5 font-medium">
                 {processOrbConfigs[0].subLabel}
               </span>
             </motion.button>
@@ -197,12 +197,12 @@ export default function OurProcessPage() {
                 color: "#ffffff"
               }}
             >
-              <span className="text-xs font-mono font-bold text-amber-200 mb-0.5">STAGE 04</span>
+              <span className="text-xs font-mono font-bold text-[#e7c0ae] mb-0.5">STAGE 04</span>
               <CheckCircle className="w-5 h-5 mb-1 text-white/90" />
               <span className="text-sm sm:text-base font-extrabold tracking-tight leading-tight">
                 {processOrbConfigs[3].shortLabel}
               </span>
-              <span className="text-[10px] text-amber-100 mt-0.5 font-medium">
+              <span className="text-[10px] text-[#f3ddd2] mt-0.5 font-medium">
                 {processOrbConfigs[3].subLabel}
               </span>
             </motion.button>
@@ -231,7 +231,7 @@ export default function OurProcessPage() {
                     PHASE {activeStep.step} OF 04
                   </span>
                   
-                  <h2 className="text-2xl sm:text-3xl font-black text-[#07162c] tracking-tight leading-snug">
+                  <h2 className="text-2xl sm:text-3xl font-black text-[#04231e] tracking-tight leading-snug">
                     {activeStep.title} — {activeStep.headline}
                   </h2>
 
@@ -242,7 +242,7 @@ export default function OurProcessPage() {
 
                 {/* Sub-Deliverables / What Happens in this Stage */}
                 <div className="pt-6 border-t border-slate-200/80">
-                  <h4 className="text-xs font-black uppercase tracking-widest text-[#07162c] mb-4">
+                  <h4 className="text-xs font-black uppercase tracking-widest text-[#04231e] mb-4">
                     Key Activities in this Stage:
                   </h4>
 
@@ -268,10 +268,10 @@ export default function OurProcessPage() {
                 <div className="pt-2">
                   <a
                     href="#contact-form"
-                    className="inline-flex items-center gap-2.5 px-6 sm:px-7 py-3 sm:py-3.5 rounded-full bg-gradient-to-r from-[#07162c] via-[#0b2545] to-[#134074] hover:from-[#0b2545] hover:to-[#1e56a0] text-white font-bold text-xs sm:text-sm tracking-wide transition-all duration-300 shadow-md hover:shadow-xl hover:-translate-y-0.5 group border border-amber-500/30"
+                    className="inline-flex items-center gap-2.5 px-6 sm:px-7 py-3 sm:py-3.5 rounded-full bg-gradient-to-r from-[#04231e] via-[#063f36] to-[#0e6b57] hover:from-[#063f36] hover:to-[#12805f] text-white font-bold text-xs sm:text-sm tracking-wide transition-all duration-300 shadow-md hover:shadow-xl hover:-translate-y-0.5 group border border-[#b87355]/30"
                   >
                     <span>Initiate Stage 01: Consultation</span>
-                    <div className="w-6 h-6 rounded-full bg-amber-400 text-slate-950 flex items-center justify-center transition-transform duration-300 group-hover:translate-x-1 group-hover:bg-amber-300 shadow-sm">
+                    <div className="w-6 h-6 rounded-full bg-[#c98a6b] text-slate-950 flex items-center justify-center transition-transform duration-300 group-hover:translate-x-1 group-hover:bg-[#d9a184] shadow-sm">
                       <ArrowRight className="w-3.5 h-3.5" />
                     </div>
                   </a>

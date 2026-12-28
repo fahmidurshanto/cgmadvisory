@@ -17,10 +17,10 @@ export default function HowWeWork() {
           transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
           className="text-center max-w-3xl mx-auto mb-16"
         >
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-800 text-xs font-bold uppercase tracking-wider mb-4 shadow-sm">
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#b87355]/10 border border-[#b87355]/30 text-[#6b3e2d] text-xs font-bold uppercase tracking-wider mb-4 shadow-sm">
             Execution Excellence
           </div>
-          <h2 className="text-3xl sm:text-5xl font-black tracking-tight text-[#07162c]">
+          <h2 className="text-3xl sm:text-5xl font-black tracking-tight text-[#04231e]">
             How We Work
           </h2>
           <p className="mt-4 text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
@@ -45,7 +45,7 @@ export default function HowWeWork() {
             >
               <div>
                 <div className="flex items-center justify-between mb-6">
-                  <span className="w-12 h-12 rounded-2xl bg-[#07162c] text-amber-400 font-black text-xl flex items-center justify-center border border-amber-500/30 shadow-md">
+                  <span className="w-12 h-12 rounded-2xl bg-[#04231e] text-[#c98a6b] font-black text-xl flex items-center justify-center border border-[#b87355]/30 shadow-md">
                     {step.step}
                   </span>
                   {idx < PROCESS_STEPS.length - 1 && (
@@ -55,11 +55,11 @@ export default function HowWeWork() {
                   )}
                 </div>
 
-                <h3 className="text-xl font-black text-[#07162c] mb-2">
+                <h3 className="text-xl font-black text-[#04231e] mb-2">
                   {step.title}
                 </h3>
                 
-                <p className="text-xs font-bold text-amber-600 mb-4">
+                <p className="text-xs font-bold text-[#a05f43] mb-4">
                   {step.headline}
                 </p>
 
@@ -71,7 +71,7 @@ export default function HowWeWork() {
               <div className="pt-4 border-t border-slate-200/60 space-y-2">
                 {step.details.map((detail, dIdx) => (
                   <div key={dIdx} className="flex items-start gap-2 text-xs text-slate-500">
-                    <CheckCircle2 className="w-3.5 h-3.5 text-amber-600 shrink-0 mt-0.5" />
+                    <CheckCircle2 className="w-3.5 h-3.5 text-[#a05f43] shrink-0 mt-0.5" />
                     <span>{detail}</span>
                   </div>
                 ))}
@@ -90,10 +90,10 @@ export default function HowWeWork() {
         >
           <Link
             href="/our-process"
-            className="inline-flex items-center gap-2.5 px-8 py-4 rounded-full bg-[#07162c] hover:bg-[#0b2545] text-white font-bold text-sm tracking-wide shadow-lg hover:shadow-xl hover:-translate-y-0.5 transition-all duration-200 group border border-amber-500/30"
+            className="inline-flex items-center gap-2.5 px-8 py-4 rounded-full bg-[#04231e] hover:bg-[#063f36] text-white font-bold text-sm tracking-wide shadow-lg hover:shadow-xl hover:-translate-y-0.5 transition-all duration-200 group border border-[#b87355]/30"
           >
             <span>Learn More About Our Process</span>
-            <div className="w-6 h-6 rounded-full bg-amber-400 text-slate-950 flex items-center justify-center transition-transform duration-300 group-hover:translate-x-1 group-hover:bg-amber-300">
+            <div className="w-6 h-6 rounded-full bg-[#c98a6b] text-slate-950 flex items-center justify-center transition-transform duration-300 group-hover:translate-x-1 group-hover:bg-[#d9a184]">
               <ArrowRight className="w-3.5 h-3.5" />
             </div>
           </Link>

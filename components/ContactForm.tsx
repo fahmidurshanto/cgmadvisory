@@ -96,15 +96,15 @@ export default function ContactForm({
       className="w-full mx-auto bg-white rounded-3xl shadow-xl border border-slate-200/90 p-8 sm:p-12 lg:p-16 relative overflow-hidden"
     >
       {/* Decorative top accent line with brand gold gradient */}
-      <div className="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-[#07162c] via-amber-400 to-[#07162c]"></div>
+      <div className="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-[#04231e] via-[#c98a6b] to-[#04231e]"></div>
 
       <div className="text-center max-w-2xl mx-auto mb-10">
-        <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-800 text-xs font-bold uppercase tracking-wider mb-4">
+        <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#b87355]/10 border border-[#b87355]/30 text-[#6b3e2d] text-xs font-bold uppercase tracking-wider mb-4">
           Direct Inquiries &amp; Advisory
         </div>
-        <h2 className="text-3xl font-black tracking-tight text-[#07162c]">{headline}</h2>
+        <h2 className="text-3xl font-black tracking-tight text-[#04231e]">{headline}</h2>
         <p className="mt-3 text-slate-600 text-sm md:text-base leading-relaxed">{subheadline}</p>
-        <p className="mt-1 text-xs text-slate-500">All submissions are delivered directly to <span className="text-[#07162c] font-bold underline decoration-amber-500">admin@cgmadvisorypteltd.com</span></p>
+        <p className="mt-1 text-xs text-slate-500">All submissions are delivered directly to <span className="text-[#04231e] font-bold underline decoration-[#b87355]">admin@cgmadvisorypteltd.com</span></p>
       </div>
 
       {status.type === "success" ? (
@@ -130,7 +130,7 @@ export default function ContactForm({
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             <div>
-              <label htmlFor="name" className="block text-xs font-bold uppercase tracking-wider text-[#07162c] mb-2">
+              <label htmlFor="name" className="block text-xs font-bold uppercase tracking-wider text-[#04231e] mb-2">
                 Full Name <span className="text-rose-500">*</span>
               </label>
               <input
@@ -141,12 +141,12 @@ export default function ContactForm({
                 value={formData.name}
                 onChange={handleChange}
                 placeholder="e.g. Marcus Tan"
-                className="w-full px-4 py-3 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-amber-500/30 focus:border-amber-500 transition text-sm text-slate-900"
+                className="w-full px-4 py-3 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#b87355]/30 focus:border-[#b87355] transition text-sm text-slate-900"
               />
             </div>
 
             <div>
-              <label htmlFor="email" className="block text-xs font-bold uppercase tracking-wider text-[#07162c] mb-2">
+              <label htmlFor="email" className="block text-xs font-bold uppercase tracking-wider text-[#04231e] mb-2">
                 Work Email <span className="text-rose-500">*</span>
               </label>
               <input
@@ -157,14 +157,14 @@ export default function ContactForm({
                 value={formData.email}
                 onChange={handleChange}
                 placeholder="marcus@company.com"
-                className="w-full px-4 py-3 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-amber-500/30 focus:border-amber-500 transition text-sm text-slate-900"
+                className="w-full px-4 py-3 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#b87355]/30 focus:border-[#b87355] transition text-sm text-slate-900"
               />
             </div>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             <div>
-              <label htmlFor="phone" className="block text-xs font-bold uppercase tracking-wider text-[#07162c] mb-2">
+              <label htmlFor="phone" className="block text-xs font-bold uppercase tracking-wider text-[#04231e] mb-2">
                 Contact Number <span className="text-rose-500">*</span>
               </label>
               <input
@@ -175,12 +175,12 @@ export default function ContactForm({
                 value={formData.phone}
                 onChange={handleChange}
                 placeholder="+65 8984 5965"
-                className="w-full px-4 py-3 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-amber-500/30 focus:border-amber-500 transition text-sm text-slate-900"
+                className="w-full px-4 py-3 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#b87355]/30 focus:border-[#b87355] transition text-sm text-slate-900"
               />
             </div>
 
             <div>
-              <label htmlFor="company" className="block text-xs font-bold uppercase tracking-wider text-[#07162c] mb-2">
+              <label htmlFor="company" className="block text-xs font-bold uppercase tracking-wider text-[#04231e] mb-2">
                 Company / Organization <span className="text-rose-500">*</span>
               </label>
               <input
@@ -191,13 +191,13 @@ export default function ContactForm({
                 value={formData.company}
                 onChange={handleChange}
                 placeholder="Company Name Pte. Ltd."
-                className="w-full px-4 py-3 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-amber-500/30 focus:border-amber-500 transition text-sm text-slate-900"
+                className="w-full px-4 py-3 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#b87355]/30 focus:border-[#b87355] transition text-sm text-slate-900"
               />
             </div>
           </div>
 
           <div>
-            <label htmlFor="service" className="block text-xs font-bold uppercase tracking-wider text-[#07162c] mb-2">
+            <label htmlFor="service" className="block text-xs font-bold uppercase tracking-wider text-[#04231e] mb-2">
               Primary Area of Interest <span className="text-rose-500">*</span>
             </label>
             <select
@@ -206,7 +206,7 @@ export default function ContactForm({
               required
               value={formData.service}
               onChange={handleChange}
-              className="w-full px-4 py-3 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-amber-500/30 focus:border-amber-500 transition text-sm text-slate-900"
+              className="w-full px-4 py-3 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#b87355]/30 focus:border-[#b87355] transition text-sm text-slate-900"
             >
               <option value="General Corporate Consultation">General Corporate Consultation</option>
               {SERVICES.map((s) => (
@@ -218,7 +218,7 @@ export default function ContactForm({
           </div>
 
           <div>
-            <label htmlFor="message" className="block text-xs font-bold uppercase tracking-wider text-[#07162c] mb-2">
+            <label htmlFor="message" className="block text-xs font-bold uppercase tracking-wider text-[#04231e] mb-2">
               Tell us about your requirements <span className="text-rose-500">*</span>
             </label>
             <textarea
@@ -229,23 +229,23 @@ export default function ContactForm({
               value={formData.message}
               onChange={handleChange}
               placeholder="Please provide details regarding the scope, specific documents required, timeline, or key objectives..."
-              className="w-full px-4 py-3 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-amber-500/30 focus:border-amber-500 transition text-sm text-slate-900"
+              className="w-full px-4 py-3 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#b87355]/30 focus:border-[#b87355] transition text-sm text-slate-900"
             ></textarea>
           </div>
 
           <button
             type="submit"
             disabled={loading}
-            className="w-full py-4 px-8 rounded-full bg-gradient-to-r from-[#07162c] via-[#0b2545] to-[#134074] hover:from-[#0b2545] hover:to-[#1e56a0] disabled:opacity-70 text-white font-bold text-base transition-all duration-300 shadow-lg hover:shadow-2xl hover:-translate-y-0.5 border border-amber-500/30 flex items-center justify-center gap-3 cursor-pointer group"
+            className="w-full py-4 px-8 rounded-full bg-gradient-to-r from-[#04231e] via-[#063f36] to-[#0e6b57] hover:from-[#063f36] hover:to-[#12805f] disabled:opacity-70 text-white font-bold text-base transition-all duration-300 shadow-lg hover:shadow-2xl hover:-translate-y-0.5 border border-[#b87355]/30 flex items-center justify-center gap-3 cursor-pointer group"
           >
             {loading ? (
               <>
-                <Loader2 className="w-5 h-5 animate-spin text-amber-400" />
+                <Loader2 className="w-5 h-5 animate-spin text-[#c98a6b]" />
                 <span>Sending details to admin@cgmadvisorypteltd.com...</span>
               </>
             ) : (
               <>
-                <div className="w-7 h-7 rounded-full bg-amber-400 text-slate-950 flex items-center justify-center transition-transform duration-300 group-hover:translate-x-0.5 group-hover:bg-amber-300 shadow-sm">
+                <div className="w-7 h-7 rounded-full bg-[#c98a6b] text-slate-950 flex items-center justify-center transition-transform duration-300 group-hover:translate-x-0.5 group-hover:bg-[#d9a184] shadow-sm">
                   <Send className="w-3.5 h-3.5" />
                 </div>
                 <span>Submit Consultation Request</span>

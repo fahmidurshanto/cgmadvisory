@@ -59,11 +59,11 @@ export default function TestimonialsSlider() {
           className="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6"
         >
           <div>
-            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-800 text-xs font-bold uppercase tracking-wider mb-3 shadow-sm">
-              <Sparkles className="w-3.5 h-3.5 text-amber-600" />
+            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#b87355]/10 border border-[#b87355]/30 text-[#6b3e2d] text-xs font-bold uppercase tracking-wider mb-3 shadow-sm">
+              <Sparkles className="w-3.5 h-3.5 text-[#a05f43]" />
               Proven Excellence &amp; Client Trust
             </div>
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-[#07162c] tracking-tight">
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-[#04231e] tracking-tight">
               Trusted by Singapore &amp; Regional Leaders
             </h2>
             <p className="mt-3 text-slate-600 text-sm sm:text-base max-w-xl font-normal leading-relaxed">
@@ -76,7 +76,7 @@ export default function TestimonialsSlider() {
             <button
               onClick={handlePrev}
               aria-label="Previous testimonials"
-              className="p-3 rounded-full bg-white hover:bg-slate-100 text-[#07162c] border border-slate-200 shadow-sm transition cursor-pointer active:scale-95"
+              className="p-3 rounded-full bg-white hover:bg-slate-100 text-[#04231e] border border-slate-200 shadow-sm transition cursor-pointer active:scale-95"
             >
               <ChevronLeft className="w-5 h-5" />
             </button>
@@ -86,7 +86,7 @@ export default function TestimonialsSlider() {
             <button
               onClick={handleNext}
               aria-label="Next testimonials"
-              className="p-3 rounded-full bg-white hover:bg-slate-100 text-[#07162c] border border-slate-200 shadow-sm transition cursor-pointer active:scale-95"
+              className="p-3 rounded-full bg-white hover:bg-slate-100 text-[#04231e] border border-slate-200 shadow-sm transition cursor-pointer active:scale-95"
             >
               <ChevronRight className="w-5 h-5" />
             </button>
@@ -106,16 +106,16 @@ export default function TestimonialsSlider() {
             {visibleTestimonials.map((t) => (
               <div
                 key={t.id}
-                className="flex flex-col justify-between p-8 rounded-3xl bg-white border border-slate-200 hover:border-amber-400 hover:shadow-xl transition-all duration-300 shadow-sm group"
+                className="flex flex-col justify-between p-8 rounded-3xl bg-white border border-slate-200 hover:border-[#c98a6b] hover:shadow-xl transition-all duration-300 shadow-sm group"
               >
                 <div>
                   <div className="flex items-center justify-between mb-6">
                     <div className="flex items-center gap-1">
                       {[...Array(5)].map((_, i) => (
-                        <Star key={i} className="w-4 h-4 fill-amber-400 text-amber-400" />
+                        <Star key={i} className="w-4 h-4 fill-[#c98a6b] text-[#c98a6b]" />
                       ))}
                     </div>
-                    <div className="w-9 h-9 rounded-full bg-amber-50 text-amber-600 flex items-center justify-center transition-colors group-hover:bg-amber-100">
+                    <div className="w-9 h-9 rounded-full bg-[#faf0ea] text-[#a05f43] flex items-center justify-center transition-colors group-hover:bg-[#f3ddd2]">
                       <Quote className="w-4 h-4" />
                     </div>
                   </div>
@@ -126,7 +126,7 @@ export default function TestimonialsSlider() {
                 </div>
 
                 <div className="pt-5 border-t border-slate-100">
-                  <div className="text-[11px] font-bold text-amber-600 uppercase tracking-wide mb-3">
+                  <div className="text-[11px] font-bold text-[#a05f43] uppercase tracking-wide mb-3">
                     {t.service}
                   </div>
 
@@ -142,13 +142,13 @@ export default function TestimonialsSlider() {
                         />
                       </div>
                     ) : (
-                      <div className="w-11 h-11 rounded-full bg-gradient-to-br from-[#07162c] to-[#0b2545] text-amber-300 font-extrabold text-xs sm:text-sm flex items-center justify-center shrink-0 shadow-md ring-1 ring-amber-500/30">
+                      <div className="w-11 h-11 rounded-full bg-gradient-to-br from-[#04231e] to-[#063f36] text-[#d9a184] font-extrabold text-xs sm:text-sm flex items-center justify-center shrink-0 shadow-md ring-1 ring-[#b87355]/30">
                         {t.initials || t.name.split(" ").map((n) => n[0]).join("")}
                       </div>
                     )}
 
                     <div className="min-w-0">
-                      <div className="font-black text-[#07162c] text-sm sm:text-base truncate">
+                      <div className="font-black text-[#04231e] text-sm sm:text-base truncate">
                         {t.name}
                       </div>
                     </div>

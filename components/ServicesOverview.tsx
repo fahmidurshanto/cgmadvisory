@@ -21,12 +21,12 @@ const bentoConfigs: Record<string, BentoConfig> = {
   // 1. Business Advisory (Top-Left 2-Col): Electric Midnight Sapphire
   "business-advisory": {
     gridSpan: "col-span-1 md:col-span-2 row-span-1 min-h-[300px] md:min-h-[330px]",
-    cardBg: "bg-gradient-to-br from-[#0c2b5e] via-[#103d80] to-[#1a56a6]",
+    cardBg: "bg-gradient-to-br from-[#074a3e] via-[#0e6b57] to-[#12805f]",
     textColor: "text-white",
-    descColor: "text-blue-100/90",
+    descColor: "text-emerald-100/90",
     badgeBg: "bg-white/20 text-white backdrop-blur-md border border-white/25",
     badgeText: "text-white",
-    buttonBg: "bg-white text-[#0c2b5e] hover:bg-amber-400 hover:text-slate-950",
+    buttonBg: "bg-white text-[#074a3e] hover:bg-[#c98a6b] hover:text-slate-950",
   },
   // 2. Legal Advisory (Top Middle): Luxe Champagne Cashmere
   "legal-advisory-documentation-support": {
@@ -42,11 +42,11 @@ const bentoConfigs: Record<string, BentoConfig> = {
   "corporate-secretarial-services": {
     gridSpan: "col-span-1 row-span-1 min-h-[300px] md:min-h-[330px]",
     cardBg: "bg-gradient-to-br from-[#7dd3fc] via-[#38bdf8] to-[#0ea5e9]",
-    textColor: "text-[#022c44]",
+    textColor: "text-[#05332b]",
     descColor: "text-[#075985]",
-    badgeBg: "bg-white/90 text-[#022c44] shadow-sm font-bold",
-    badgeText: "text-[#022c44]",
-    buttonBg: "bg-white text-[#022c44] shadow-md hover:bg-[#022c44] hover:text-white",
+    badgeBg: "bg-white/90 text-[#05332b] shadow-sm font-bold",
+    badgeText: "text-[#05332b]",
+    buttonBg: "bg-white text-[#05332b] shadow-md hover:bg-[#05332b] hover:text-white",
   },
   // 4. Corporate Structuring (Bottom Left Tall 2-Row): Rich Crimson Sunset / Royal Amber
   "corporate-structuring-incorporation": {
@@ -86,7 +86,7 @@ const bentoConfigs: Record<string, BentoConfig> = {
     descColor: "text-emerald-100",
     badgeBg: "bg-white/20 text-white backdrop-blur-md border border-white/25",
     badgeText: "text-white",
-    buttonBg: "bg-white text-[#064e3b] hover:bg-amber-400 hover:text-slate-950",
+    buttonBg: "bg-white text-[#064e3b] hover:bg-[#c98a6b] hover:text-slate-950",
   },
   // 8. Tax Coordination (Bottom Middle): Royal Wisteria / Pastel Amethyst
   "tax-coordination": {
@@ -101,12 +101,12 @@ const bentoConfigs: Record<string, BentoConfig> = {
   // 9. Event Planning & Management (Bottom Right): Midnight Obsidian / Deep Violet Navy
   "event-planning-management": {
     gridSpan: "col-span-1 row-span-1 min-h-[220px] md:min-h-[260px]",
-    cardBg: "bg-gradient-to-br from-[#0f172a] via-[#1e1b4b] to-[#172554]",
+    cardBg: "bg-gradient-to-br from-[#0f172a] via-[#1e1b4b] to-[#063f36]",
     textColor: "text-white",
     descColor: "text-slate-200",
-    badgeBg: "bg-amber-400 text-slate-950 font-bold",
+    badgeBg: "bg-[#c98a6b] text-slate-950 font-bold",
     badgeText: "text-slate-950",
-    buttonBg: "bg-white text-slate-950 hover:bg-amber-400",
+    buttonBg: "bg-white text-slate-950 hover:bg-[#c98a6b]",
   },
 };
 
@@ -123,11 +123,11 @@ export default function ServicesOverview() {
         {/* Section Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-12">
           <div className="max-w-2xl">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-800 text-xs font-bold uppercase tracking-wider mb-3">
-              <Sparkles className="w-3.5 h-3.5 text-amber-600" />
+            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#b87355]/10 border border-[#b87355]/30 text-[#6b3e2d] text-xs font-bold uppercase tracking-wider mb-3">
+              <Sparkles className="w-3.5 h-3.5 text-[#a05f43]" />
               Comprehensive Capabilities
             </div>
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-[#07162c]">
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-[#04231e]">
               Our 9 Core Service Offerings
             </h2>
             <p className="mt-3 text-slate-600 text-base leading-relaxed">
@@ -143,14 +143,14 @@ export default function ServicesOverview() {
                 onClick={() => setActiveFilter(cat)}
                 className={`relative px-5 py-2.5 rounded-full text-xs font-bold transition-all cursor-pointer ${
                   activeFilter === cat
-                    ? "bg-[#07162c] text-white shadow-md"
+                    ? "bg-[#04231e] text-white shadow-md"
                     : "bg-slate-100 text-slate-600 hover:bg-slate-200"
                 }`}
               >
                 {activeFilter === cat && (
                   <motion.div
                     layoutId="activeFilterBubble"
-                    className="absolute inset-0 bg-[#07162c] rounded-full z-0"
+                    className="absolute inset-0 bg-[#04231e] rounded-full z-0"
                     transition={{ type: "spring", stiffness: 400, damping: 30 }}
                   />
                 )}
@@ -170,7 +170,7 @@ export default function ServicesOverview() {
               const cfg = bentoConfigs[service.slug] || {
                 gridSpan: "col-span-1 min-h-[280px]",
                 cardBg: "bg-slate-100",
-                textColor: "text-[#07162c]",
+                textColor: "text-[#04231e]",
                 descColor: "text-slate-600",
                 badgeBg: "bg-white text-slate-800 shadow-sm",
                 badgeText: "text-slate-800",

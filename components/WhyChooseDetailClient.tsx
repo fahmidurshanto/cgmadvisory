@@ -29,8 +29,8 @@ const iconMap: Record<string, React.ElementType> = {
 // Distinct signature colors for the 4 pillars (matching Kroll orbital disks)
 const pillarColorMap: Record<string, { color: string; bgSoft: string; badge: string }> = {
   "documentation-focus": {
-    color: "#024a86", // Deep Cobalt Navy
-    bgSoft: "bg-blue-50/70",
+    color: "#0a5c4d", // Deep Cobalt Navy
+    bgSoft: "bg-emerald-50/70",
     badge: "Operational Advantage"
   },
   "experienced-solicitor-panel": {
@@ -44,8 +44,8 @@ const pillarColorMap: Record<string, { color: string; bgSoft: string; badge: str
     badge: "Integrated Synergy"
   },
   "singapore-based-knowledge": {
-    color: "#d97706", // Polished Amber
-    bgSoft: "bg-amber-50/70",
+    color: "#a05f43", // Polished Amber
+    bgSoft: "bg-[#faf0ea]/70",
     badge: "Jurisdictional Mastery"
   },
 };
@@ -53,7 +53,7 @@ const pillarColorMap: Record<string, { color: string; bgSoft: string; badge: str
 export default function WhyChooseDetailClient({ item }: Props) {
   const Icon = iconMap[item.icon] || ShieldCheck;
   const config = pillarColorMap[item.slug] || {
-    color: "#07162c",
+    color: "#04231e",
     bgSoft: "bg-slate-50",
     badge: "Strategic Differentiator"
   };
@@ -76,7 +76,7 @@ export default function WhyChooseDetailClient({ item }: Props) {
           >
             <Link
               href="/"
-              className="inline-flex items-center gap-2 text-xs font-bold text-slate-600 hover:text-[#07162c] mb-8 transition group"
+              className="inline-flex items-center gap-2 text-xs font-bold text-slate-600 hover:text-[#04231e] mb-8 transition group"
             >
               <ArrowLeft className="w-4 h-4 transition-transform group-hover:-translate-x-1" />
               <span>Back to Home</span>
@@ -121,7 +121,7 @@ export default function WhyChooseDetailClient({ item }: Props) {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.2 }}
-            className="text-3xl sm:text-5xl lg:text-6xl font-black text-[#07162c] tracking-tight leading-tight"
+            className="text-3xl sm:text-5xl lg:text-6xl font-black text-[#04231e] tracking-tight leading-tight"
           >
             &ldquo;{item.title}&rdquo;
           </motion.h1>
@@ -154,7 +154,7 @@ export default function WhyChooseDetailClient({ item }: Props) {
           >
             Core Institutional Commitment
           </span>
-          <h2 className="text-2xl sm:text-3xl font-black text-[#07162c] tracking-tight">
+          <h2 className="text-2xl sm:text-3xl font-black text-[#04231e] tracking-tight">
             The CGM Advisory Standard
           </h2>
           <p className="text-base sm:text-lg text-slate-700 leading-relaxed font-normal">
@@ -171,7 +171,7 @@ export default function WhyChooseDetailClient({ item }: Props) {
           className="bg-white border border-slate-200/90 rounded-3xl p-8 sm:p-12 shadow-sm space-y-6"
         >
           <div className="flex items-center justify-between">
-            <h3 className="text-xl sm:text-2xl font-black text-[#07162c] tracking-tight">
+            <h3 className="text-xl sm:text-2xl font-black text-[#04231e] tracking-tight">
               Key Operational Highlights
             </h3>
             <span 
@@ -221,17 +221,17 @@ export default function WhyChooseDetailClient({ item }: Props) {
         >
           <Link
             href="/"
-            className="text-xs sm:text-sm font-bold text-slate-600 hover:text-[#07162c] transition-colors"
+            className="text-xs sm:text-sm font-bold text-slate-600 hover:text-[#04231e] transition-colors"
           >
             ← Explore other advantages
           </Link>
 
           <Link
             href="/services"
-            className="inline-flex items-center gap-2.5 px-6 sm:px-7 py-3 sm:py-3.5 rounded-full bg-gradient-to-r from-[#07162c] via-[#0b2545] to-[#134074] hover:from-[#0b2545] hover:to-[#1e56a0] text-white font-bold text-xs sm:text-sm tracking-wide transition-all duration-300 shadow-md hover:shadow-xl hover:-translate-y-0.5 group border border-amber-500/30"
+            className="inline-flex items-center gap-2.5 px-6 sm:px-7 py-3 sm:py-3.5 rounded-full bg-gradient-to-r from-[#04231e] via-[#063f36] to-[#0e6b57] hover:from-[#063f36] hover:to-[#12805f] text-white font-bold text-xs sm:text-sm tracking-wide transition-all duration-300 shadow-md hover:shadow-xl hover:-translate-y-0.5 group border border-[#b87355]/30"
           >
             <span>See How This Powers Our Services</span>
-            <div className="w-5 h-5 rounded-full bg-amber-400 text-slate-950 flex items-center justify-center transition-transform duration-300 group-hover:translate-x-0.5 group-hover:bg-amber-300 shadow-sm">
+            <div className="w-5 h-5 rounded-full bg-[#c98a6b] text-slate-950 flex items-center justify-center transition-transform duration-300 group-hover:translate-x-0.5 group-hover:bg-[#d9a184] shadow-sm">
               <ArrowRight className="w-3 h-3" />
             </div>
           </Link>

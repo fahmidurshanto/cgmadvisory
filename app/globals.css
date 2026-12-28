@@ -2,16 +2,16 @@
 
 :root {
   --background: #f8fafc;
-  --foreground: #0b192c;
+  --foreground: #04231e;
   
   /* Brand Colors from Logo */
-  --cgm-navy: #0b2545;
-  --cgm-navy-dark: #07162c;
-  --cgm-blue: #134074;
-  --cgm-blue-light: #1e56a0;
-  --cgm-gold: #c59b27;
-  --cgm-gold-light: #e5b842;
-  --cgm-gold-dark: #a17c18;
+  --cgm-navy: #063f36;
+  --cgm-navy-dark: #04231e;
+  --cgm-blue: #0e6b57;
+  --cgm-blue-light: #12805f;
+  --cgm-gold: #b87355;
+  --cgm-gold-light: #d9a184;
+  --cgm-gold-dark: #844c35;
 }
 
 @theme inline {

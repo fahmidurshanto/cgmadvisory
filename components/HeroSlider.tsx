@@ -156,7 +156,7 @@ export default function HeroSlider() {
 
           {/* Angular Gold Accent Wedge */}
           <div
-            className="absolute top-0 right-0 h-full w-28 sm:w-44 bg-gradient-to-l from-amber-500/50 via-amber-600/20 to-transparent pointer-events-none z-10"
+            className="absolute top-0 right-0 h-full w-28 sm:w-44 bg-gradient-to-l from-[#b87355]/50 via-[#a05f43]/20 to-transparent pointer-events-none z-10"
             style={{
               clipPath: "polygon(100% 0, 100% 100%, 25% 100%)",
             }}
@@ -173,17 +173,17 @@ export default function HeroSlider() {
                 transition={{ duration: 0.45, ease: "easeOut" }}
                 className="space-y-4"
               >
-                <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/90 backdrop-blur-md border border-amber-500/50 text-[#0b2545] text-xs font-bold uppercase tracking-wider shadow-lg w-fit">
-                  <span className="w-2 h-2 rounded-full bg-amber-500 animate-pulse" />
+                <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/90 backdrop-blur-md border border-[#b87355]/50 text-[#063f36] text-xs font-bold uppercase tracking-wider shadow-lg w-fit">
+                  <span className="w-2 h-2 rounded-full bg-[#b87355] animate-pulse" />
                   <span>{currentMedia.statBadge}</span>
                 </div>
 
-                <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl bg-white/95 backdrop-blur-md border border-amber-500/40 flex items-center justify-center text-[#0b2545] shadow-2xl shrink-0">
-                  <IconComponent className="w-8 h-8 sm:w-10 sm:h-10 text-amber-600" />
+                <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl bg-white/95 backdrop-blur-md border border-[#b87355]/40 flex items-center justify-center text-[#063f36] shadow-2xl shrink-0">
+                  <IconComponent className="w-8 h-8 sm:w-10 sm:h-10 text-[#a05f43]" />
                 </div>
 
                 <div className="space-y-1.5 min-h-[90px] flex flex-col justify-center">
-                  <span className="text-xs font-mono text-amber-300 uppercase tracking-widest block font-bold drop-shadow">
+                  <span className="text-xs font-mono text-[#d9a184] uppercase tracking-widest block font-bold drop-shadow">
                     {currentService.category}
                   </span>
                   <h3 className="text-2xl sm:text-3xl font-extrabold text-white tracking-tight leading-snug drop-shadow-lg line-clamp-2">
@@ -222,8 +222,8 @@ export default function HeroSlider() {
 
           {/* Floating Mobile Stat Badge */}
           <div className="absolute bottom-3 left-4 right-4 z-10 flex items-center justify-between gap-2">
-            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-black/60 backdrop-blur-md border border-amber-400/50 text-amber-300 text-[11px] font-bold uppercase tracking-wider truncate">
-              <span className="w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse shrink-0" />
+            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-black/60 backdrop-blur-md border border-[#c98a6b]/50 text-[#d9a184] text-[11px] font-bold uppercase tracking-wider truncate">
+              <span className="w-1.5 h-1.5 rounded-full bg-[#c98a6b] animate-pulse shrink-0" />
               <span className="truncate">{currentMedia.statBadge}</span>
             </span>
 
@@ -247,18 +247,18 @@ export default function HeroSlider() {
               >
                 {/* Category Badge */}
                 <div className="flex items-center gap-2">
-                  <span className="px-3 py-1 rounded bg-[#0b2545] text-amber-400 text-[11px] sm:text-xs font-extrabold uppercase tracking-wider shadow-xs">
+                  <span className="px-3 py-1 rounded bg-[#063f36] text-[#c98a6b] text-[11px] sm:text-xs font-extrabold uppercase tracking-wider shadow-xs">
                     {currentService.category}
                   </span>
                 </div>
 
                 {/* Service Name & Icon Header */}
                 <div className="flex items-start gap-3 sm:gap-4">
-                  <div className="w-10 h-10 sm:w-12 sm:h-12 rounded-xl bg-amber-50 border border-amber-200 text-amber-700 flex items-center justify-center shrink-0 shadow-xs mt-0.5">
+                  <div className="w-10 h-10 sm:w-12 sm:h-12 rounded-xl bg-[#faf0ea] border border-[#e7c0ae] text-[#844c35] flex items-center justify-center shrink-0 shadow-xs mt-0.5">
                     <IconComponent className="w-5 h-5 sm:w-6 sm:h-6" />
                   </div>
                   <div className="flex-1">
-                    <h2 className="text-xl sm:text-2xl lg:text-3xl xl:text-4xl font-black text-[#07162c] tracking-tight leading-snug">
+                    <h2 className="text-xl sm:text-2xl lg:text-3xl xl:text-4xl font-black text-[#04231e] tracking-tight leading-snug">
                       {currentService.title}
                     </h2>
                   </div>
@@ -275,17 +275,17 @@ export default function HeroSlider() {
                 <div className="pt-2 flex items-center gap-2.5 sm:gap-4 flex-wrap">
                   <Link
                     href={`/services/${currentService.slug}`}
-                    className="inline-flex items-center gap-2 px-5 sm:px-7 py-2.5 sm:py-3.5 rounded-full bg-gradient-to-r from-[#07162c] via-[#0b2545] to-[#134074] hover:from-[#0b2545] hover:to-[#1e56a0] text-white font-bold text-xs sm:text-sm tracking-wide transition-all duration-300 shadow-md hover:shadow-xl hover:-translate-y-0.5 group border border-amber-500/30"
+                    className="inline-flex items-center gap-2 px-5 sm:px-7 py-2.5 sm:py-3.5 rounded-full bg-gradient-to-r from-[#04231e] via-[#063f36] to-[#0e6b57] hover:from-[#063f36] hover:to-[#12805f] text-white font-bold text-xs sm:text-sm tracking-wide transition-all duration-300 shadow-md hover:shadow-xl hover:-translate-y-0.5 group border border-[#b87355]/30"
                   >
                     <span>Learn More</span>
-                    <div className="w-5 h-5 sm:w-6 sm:h-6 rounded-full bg-amber-400 text-slate-950 flex items-center justify-center transition-transform duration-300 group-hover:translate-x-1 group-hover:bg-amber-300 shadow-xs">
+                    <div className="w-5 h-5 sm:w-6 sm:h-6 rounded-full bg-[#c98a6b] text-slate-950 flex items-center justify-center transition-transform duration-300 group-hover:translate-x-1 group-hover:bg-[#d9a184] shadow-xs">
                       <ArrowRight className="w-3 h-3 sm:w-3.5 sm:h-3.5" />
                     </div>
                   </Link>
 
                   <Link
                     href="/book-consultation"
-                    className="inline-flex items-center justify-center px-4 sm:px-7 py-2.5 sm:py-3.5 rounded-full border border-slate-300 bg-white hover:bg-slate-50 hover:border-[#0b2545] text-[#07162c] font-bold text-xs sm:text-sm tracking-wide transition-all duration-300 shadow-xs hover:shadow-md hover:-translate-y-0.5"
+                    className="inline-flex items-center justify-center px-4 sm:px-7 py-2.5 sm:py-3.5 rounded-full border border-slate-300 bg-white hover:bg-slate-50 hover:border-[#063f36] text-[#04231e] font-bold text-xs sm:text-sm tracking-wide transition-all duration-300 shadow-xs hover:shadow-md hover:-translate-y-0.5"
                   >
                     Book Consultation
                   </Link>
@@ -301,7 +301,7 @@ export default function HeroSlider() {
             {/* Previous Button */}
             <button
               onClick={handlePrev}
-              className="p-2 sm:p-3 bg-white hover:bg-slate-100 text-[#07162c] border border-slate-300 transition-colors cursor-pointer shadow-sm shrink-0 active:scale-95 rounded-lg"
+              className="p-2 sm:p-3 bg-white hover:bg-slate-100 text-[#04231e] border border-slate-300 transition-colors cursor-pointer shadow-sm shrink-0 active:scale-95 rounded-lg"
               aria-label="Previous service"
             >
               <ChevronLeft className="w-4 h-4 sm:w-5 sm:h-5" />
@@ -324,7 +324,7 @@ export default function HeroSlider() {
                     transition={{ type: "spring", stiffness: 450, damping: 35 }}
                     className={`relative flex-1 sm:flex-none sm:w-36 md:w-40 lg:w-44 h-14 sm:h-18 md:h-20 p-1.5 sm:p-2 text-left transition-colors duration-200 cursor-pointer overflow-hidden border shrink-0 rounded-lg ${
                       isSelected
-                        ? "border-amber-500 shadow-md ring-2 ring-amber-400/50"
+                        ? "border-[#b87355] shadow-md ring-2 ring-[#c98a6b]/50"
                         : "border-slate-300 hover:border-slate-500 opacity-80 hover:opacity-100"
                     }`}
                   >
@@ -346,7 +346,7 @@ export default function HeroSlider() {
                     {isSelected && (
                       <motion.div
                         layoutId="activeIndicator"
-                        className="absolute bottom-0 left-0 right-0 h-1 bg-amber-400 z-20"
+                        className="absolute bottom-0 left-0 right-0 h-1 bg-[#c98a6b] z-20"
                       />
                     )}
                   </motion.button>
@@ -357,7 +357,7 @@ export default function HeroSlider() {
             {/* Next Button - Immediately beside the 3rd thumbnail */}
             <button
               onClick={handleNext}
-              className="p-2 sm:p-3 bg-white hover:bg-slate-100 text-[#07162c] border border-slate-300 transition-colors cursor-pointer shadow-sm shrink-0 active:scale-95 rounded-lg"
+              className="p-2 sm:p-3 bg-white hover:bg-slate-100 text-[#04231e] border border-slate-300 transition-colors cursor-pointer shadow-sm shrink-0 active:scale-95 rounded-lg"
               aria-label="Next service"
             >
               <ChevronRight className="w-4 h-4 sm:w-5 sm:h-5" />
@@ -368,7 +368,7 @@ export default function HeroSlider() {
           <div className="pt-2 flex items-center justify-between sm:justify-start gap-3">
             <button
               onClick={togglePlay}
-              className="flex items-center gap-1.5 text-xs text-slate-500 hover:text-[#07162c] transition-colors font-semibold cursor-pointer"
+              className="flex items-center gap-1.5 text-xs text-slate-500 hover:text-[#04231e] transition-colors font-semibold cursor-pointer"
               aria-label={isPlaying ? "Pause automatic slideshow" : "Play automatic slideshow"}
             >
               {isPlaying ? (

@@ -37,16 +37,16 @@ export default function ServicesPage() {
       {/* 1. Hero matching About Us style: Light executive white canvas with amber ambient glow */}
       <section className="bg-white border-b border-slate-200/90 py-16 sm:py-20 lg:py-24 text-center relative overflow-hidden">
         {/* Amber Ambient Glow */}
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-amber-500/10 rounded-full blur-3xl pointer-events-none" />
+        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-[#b87355]/10 rounded-full blur-3xl pointer-events-none" />
 
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 space-y-4">
           <motion.div
             initial={{ opacity: 0, y: -15 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5 }}
-            className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-800 text-xs font-bold uppercase tracking-wider shadow-xs"
+            className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#b87355]/10 border border-[#b87355]/30 text-[#6b3e2d] text-xs font-bold uppercase tracking-wider shadow-xs"
           >
-            <Sparkles className="w-3.5 h-3.5 text-amber-600" />
+            <Sparkles className="w-3.5 h-3.5 text-[#a05f43]" />
             Capabilities Directory
           </motion.div>
 
@@ -54,7 +54,7 @@ export default function ServicesPage() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.1 }}
-            className="text-4xl sm:text-5xl lg:text-6xl font-black text-[#07162c] tracking-tight"
+            className="text-4xl sm:text-5xl lg:text-6xl font-black text-[#04231e] tracking-tight"
           >
             Our Services
           </motion.h1>
@@ -86,7 +86,7 @@ export default function ServicesPage() {
               {/* Category Header */}
               <div className="border-b border-slate-200/90 pb-4 flex items-center justify-between">
                 <div>
-                  <h2 className="text-2xl sm:text-3xl font-black text-[#07162c] tracking-tight">
+                  <h2 className="text-2xl sm:text-3xl font-black text-[#04231e] tracking-tight">
                     {cat}
                   </h2>
                   <p className="text-xs sm:text-sm text-slate-500 mt-1 font-medium">
@@ -111,21 +111,21 @@ export default function ServicesPage() {
                     >
                       <Link
                         href={`/services/${service.slug}`}
-                        className="group flex flex-col justify-between h-full p-8 rounded-3xl bg-white border border-slate-200/90 hover:border-amber-400 hover:shadow-2xl transition-all duration-300 shadow-sm"
+                        className="group flex flex-col justify-between h-full p-8 rounded-3xl bg-white border border-slate-200/90 hover:border-[#c98a6b] hover:shadow-2xl transition-all duration-300 shadow-sm"
                       >
                         <div className="space-y-4">
                           <div className="flex items-center justify-between">
                             {/* Icon box themed with executive navy & amber highlight on hover */}
-                            <div className="w-12 h-12 rounded-2xl bg-slate-100 text-[#07162c] flex items-center justify-center group-hover:bg-[#07162c] group-hover:text-amber-400 transition-colors shadow-xs">
+                            <div className="w-12 h-12 rounded-2xl bg-slate-100 text-[#04231e] flex items-center justify-center group-hover:bg-[#04231e] group-hover:text-[#c98a6b] transition-colors shadow-xs">
                               <Icon className="w-6 h-6" />
                             </div>
                           </div>
 
-                          <h3 className="text-xl font-black text-[#07162c] group-hover:text-[#0b3b60] transition-colors leading-snug">
+                          <h3 className="text-xl font-black text-[#04231e] group-hover:text-[#0a5c4d] transition-colors leading-snug">
                             {service.title}
                           </h3>
 
-                          <p className="text-xs font-semibold text-amber-700">
+                          <p className="text-xs font-semibold text-[#844c35]">
                             {service.tagline}
                           </p>
 
@@ -135,9 +135,9 @@ export default function ServicesPage() {
                         </div>
 
                         {/* Card bottom link styled with corporate navy & amber hover */}
-                        <div className="pt-6 mt-6 border-t border-slate-100 flex items-center justify-between text-xs font-bold uppercase tracking-wider text-[#07162c] group-hover:text-amber-600 transition-colors">
+                        <div className="pt-6 mt-6 border-t border-slate-100 flex items-center justify-between text-xs font-bold uppercase tracking-wider text-[#04231e] group-hover:text-[#a05f43] transition-colors">
                           <span>Read Full Specifications</span>
-                          <div className="w-6 h-6 rounded-full bg-slate-100 group-hover:bg-[#07162c] group-hover:text-amber-400 flex items-center justify-center transition-colors">
+                          <div className="w-6 h-6 rounded-full bg-slate-100 group-hover:bg-[#04231e] group-hover:text-[#c98a6b] flex items-center justify-center transition-colors">
                             <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
                           </div>
                         </div>

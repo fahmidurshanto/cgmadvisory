@@ -62,8 +62,8 @@ export default function ServiceDetailClient({ service, media }: Props) {
         </motion.div>
 
         {/* Sophisticated Dual Gradient Overlays for High Legibility */}
-        <div className="absolute inset-0 bg-gradient-to-r from-[#07162c]/95 via-[#0b2545]/90 to-[#07162c]/85" />
-        <div className="absolute inset-0 bg-gradient-to-t from-[#07162c] via-transparent to-transparent pointer-events-none" />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#04231e]/95 via-[#063f36]/90 to-[#04231e]/85" />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#04231e] via-transparent to-transparent pointer-events-none" />
 
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <motion.div
@@ -73,7 +73,7 @@ export default function ServiceDetailClient({ service, media }: Props) {
           >
             <Link
               href="/services"
-              className="inline-flex items-center gap-2 text-xs font-bold text-amber-400 hover:text-amber-300 mb-8 transition group"
+              className="inline-flex items-center gap-2 text-xs font-bold text-[#c98a6b] hover:text-[#d9a184] mb-8 transition group"
             >
               <ArrowLeft className="w-4 h-4 transition-transform group-hover:-translate-x-1" />
               <span>Back to All Services</span>
@@ -89,8 +89,8 @@ export default function ServiceDetailClient({ service, media }: Props) {
             <span className="px-3.5 py-1 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-white text-xs font-bold uppercase tracking-wider">
               {service.category}
             </span>
-            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-500/20 border border-amber-500/40 text-amber-300 text-xs font-bold uppercase tracking-wider">
-              <Sparkles className="w-3 h-3 text-amber-400" />
+            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#b87355]/20 border border-[#b87355]/40 text-[#d9a184] text-xs font-bold uppercase tracking-wider">
+              <Sparkles className="w-3 h-3 text-[#c98a6b]" />
               {media.statBadge}
             </span>
           </motion.div>
@@ -100,9 +100,9 @@ export default function ServiceDetailClient({ service, media }: Props) {
               initial={{ opacity: 0, scale: 0.8 }}
               animate={{ opacity: 1, scale: 1 }}
               transition={{ duration: 0.5, delay: 0.15 }}
-              className="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl bg-gradient-to-br from-[#0b2545] to-[#134074] border border-amber-500/40 flex items-center justify-center shrink-0 shadow-2xl text-white"
+              className="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl bg-gradient-to-br from-[#063f36] to-[#0e6b57] border border-[#b87355]/40 flex items-center justify-center shrink-0 shadow-2xl text-white"
             >
-              <Icon className="w-8 h-8 sm:w-10 sm:h-10 text-amber-400" />
+              <Icon className="w-8 h-8 sm:w-10 sm:h-10 text-[#c98a6b]" />
             </motion.div>
             
             <div className="space-y-3">
@@ -142,10 +142,10 @@ export default function ServiceDetailClient({ service, media }: Props) {
               className="lg:col-span-7 space-y-6"
             >
               <div>
-                <span className="text-xs font-bold uppercase tracking-widest text-[#0b3b60] block mb-2">
+                <span className="text-xs font-bold uppercase tracking-widest text-[#0a5c4d] block mb-2">
                   Practice Scope
                 </span>
-                <h2 className="text-2xl sm:text-4xl font-black text-[#07162c] tracking-tight">
+                <h2 className="text-2xl sm:text-4xl font-black text-[#04231e] tracking-tight">
                   What It Is
                 </h2>
               </div>
@@ -155,9 +155,9 @@ export default function ServiceDetailClient({ service, media }: Props) {
               </p>
 
               <div className="p-6 bg-slate-50 border border-slate-200/90 rounded-2xl flex items-start gap-4 shadow-xs">
-                <ShieldCheck className="w-6 h-6 text-[#0b3b60] shrink-0 mt-0.5" />
+                <ShieldCheck className="w-6 h-6 text-[#0a5c4d] shrink-0 mt-0.5" />
                 <div>
-                  <h4 className="font-extrabold text-[#07162c] text-sm sm:text-base">
+                  <h4 className="font-extrabold text-[#04231e] text-sm sm:text-base">
                     Solicitor-Backed &amp; Regulatory Aligned
                   </h4>
                   <p className="text-xs sm:text-sm text-slate-600 mt-1 leading-relaxed">
@@ -184,7 +184,7 @@ export default function ServiceDetailClient({ service, media }: Props) {
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-transparent to-transparent" />
                 <div className="absolute bottom-5 left-5 right-5 text-white">
-                  <span className="text-[11px] font-mono font-bold text-amber-300 block uppercase tracking-wider mb-1">
+                  <span className="text-[11px] font-mono font-bold text-[#d9a184] block uppercase tracking-wider mb-1">
                     Featured Practice
                   </span>
                   <p className="text-sm sm:text-base font-bold leading-tight drop-shadow-sm">
@@ -204,10 +204,10 @@ export default function ServiceDetailClient({ service, media }: Props) {
             viewport={{ once: true, margin: "-50px" }}
             transition={{ duration: 0.5 }}
           >
-            <span className="text-xs font-bold uppercase tracking-widest text-[#0b3b60] block mb-2">
+            <span className="text-xs font-bold uppercase tracking-widest text-[#0a5c4d] block mb-2">
               Scope &amp; Scope of Work
             </span>
-            <h2 className="text-2xl sm:text-4xl font-black text-[#07162c] tracking-tight mb-8">
+            <h2 className="text-2xl sm:text-4xl font-black text-[#04231e] tracking-tight mb-8">
               What We Offer
             </h2>
           </motion.div>
@@ -218,15 +218,15 @@ export default function ServiceDetailClient({ service, media }: Props) {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-40px" }}
               transition={{ duration: 0.5, delay: 0.1 }}
-              className="bg-[#f0f5fa] p-8 rounded-3xl border border-slate-200"
+              className="bg-[#eef6f3] p-8 rounded-3xl border border-slate-200"
             >
-              <h4 className="text-sm font-black text-[#07162c] uppercase tracking-wider mb-5">
+              <h4 className="text-sm font-black text-[#04231e] uppercase tracking-wider mb-5">
                 Core Service Capabilities
               </h4>
               <ul className="space-y-4">
                 {service.keyBullets.map((bullet, i) => (
                   <li key={i} className="flex items-start gap-3.5 text-sm sm:text-base text-slate-700">
-                    <CheckCircle2 className="w-5 h-5 text-[#0b3b60] shrink-0 mt-0.5" />
+                    <CheckCircle2 className="w-5 h-5 text-[#0a5c4d] shrink-0 mt-0.5" />
                     <span>{bullet}</span>
                   </li>
                 ))}
@@ -240,7 +240,7 @@ export default function ServiceDetailClient({ service, media }: Props) {
               transition={{ duration: 0.5, delay: 0.2 }}
               className="bg-slate-50 p-8 rounded-3xl border border-slate-200"
             >
-              <h4 className="text-sm font-black text-[#07162c] uppercase tracking-wider mb-5">
+              <h4 className="text-sm font-black text-[#04231e] uppercase tracking-wider mb-5">
                 Target Deliverables
               </h4>
               <ul className="space-y-4">
@@ -263,10 +263,10 @@ export default function ServiceDetailClient({ service, media }: Props) {
             viewport={{ once: true, margin: "-50px" }}
             transition={{ duration: 0.5 }}
           >
-            <span className="text-xs font-bold uppercase tracking-widest text-[#0b3b60] block mb-2">
+            <span className="text-xs font-bold uppercase tracking-widest text-[#0a5c4d] block mb-2">
               Implementation Methodology
             </span>
-            <h2 className="text-2xl sm:text-4xl font-black text-[#07162c] tracking-tight mb-8">
+            <h2 className="text-2xl sm:text-4xl font-black text-[#04231e] tracking-tight mb-8">
               How It Works
             </h2>
           </motion.div>
@@ -280,12 +280,12 @@ export default function ServiceDetailClient({ service, media }: Props) {
                 viewport={{ once: true, margin: "-40px" }}
                 transition={{ duration: 0.5, delay: idx * 0.1 }}
                 whileHover={{ y: -6, scale: 1.02 }}
-                className="p-6 rounded-3xl bg-slate-50 border border-slate-200/90 hover:border-amber-400 hover:shadow-lg transition-all duration-300"
+                className="p-6 rounded-3xl bg-slate-50 border border-slate-200/90 hover:border-[#c98a6b] hover:shadow-lg transition-all duration-300"
               >
-                <span className="text-xs font-mono font-black text-[#0b3b60] block mb-2">
+                <span className="text-xs font-mono font-black text-[#0a5c4d] block mb-2">
                   PHASE 0{idx + 1}
                 </span>
-                <h4 className="text-base font-bold text-[#07162c] mb-2">
+                <h4 className="text-base font-bold text-[#04231e] mb-2">
                   {step.title}
                 </h4>
                 <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">

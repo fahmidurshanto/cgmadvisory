@@ -5,7 +5,7 @@ import { Mail, MapPin, Phone, ShieldCheck, ArrowRight, Globe } from "lucide-reac
 
 export default function Footer() {
   return (
-    <footer className="bg-[#07162c] text-slate-300 border-t border-slate-800">
+    <footer className="bg-[#04231e] text-slate-300 border-t border-slate-800">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
           {/* Column 1: Logo + Tagline */}
@@ -13,7 +13,7 @@ export default function Footer() {
             <Link href="/" className="inline-block">
               <div className="bg-white rounded-xl p-2.5 shadow-lg inline-block">
                 <Image
-                  src="/logo.jpg"
+                  src="/logo.png"
                   alt="CGM Advisory Pte. Ltd."
                   width={180}
                   height={62}
@@ -22,7 +22,7 @@ export default function Footer() {
               </div>
             </Link>
             
-            <p className="text-amber-400 font-semibold text-sm tracking-wide">
+            <p className="text-[#c98a6b] font-semibold text-sm tracking-wide">
               &ldquo;Connecting Business &amp; Law&rdquo;
             </p>
             
@@ -33,32 +33,32 @@ export default function Footer() {
 
           {/* Column 2: Quick Links */}
           <div>
-            <h4 className="text-sm font-bold uppercase tracking-wider text-amber-400 mb-4">
+            <h4 className="text-sm font-bold uppercase tracking-wider text-[#c98a6b] mb-4">
               Quick Links
             </h4>
             <ul className="space-y-2.5 text-sm">
               <li>
-                <Link href="/" className="hover:text-amber-300 transition-colors">
+                <Link href="/" className="hover:text-[#d9a184] transition-colors">
                   Home
                 </Link>
               </li>
               <li>
-                <Link href="/about" className="hover:text-amber-300 transition-colors">
+                <Link href="/about" className="hover:text-[#d9a184] transition-colors">
                   About Us
                 </Link>
               </li>
               <li>
-                <Link href="/services" className="hover:text-amber-300 transition-colors">
+                <Link href="/services" className="hover:text-[#d9a184] transition-colors">
                   All Services
                 </Link>
               </li>
               <li>
-                <Link href="/our-process" className="hover:text-amber-300 transition-colors">
+                <Link href="/our-process" className="hover:text-[#d9a184] transition-colors">
                   Our Process
                 </Link>
               </li>
               <li>
-                <Link href="/book-consultation" className="hover:text-amber-300 transition-colors">
+                <Link href="/book-consultation" className="hover:text-[#d9a184] transition-colors">
                   Book Consultation
                 </Link>
               </li>
@@ -67,7 +67,7 @@ export default function Footer() {
 
           {/* Column 3: Services List (9 items) */}
           <div>
-            <h4 className="text-sm font-bold uppercase tracking-wider text-amber-400 mb-4">
+            <h4 className="text-sm font-bold uppercase tracking-wider text-[#c98a6b] mb-4">
               Our 9 Core Services
             </h4>
             <ul className="space-y-2 text-xs text-slate-400">
@@ -75,7 +75,7 @@ export default function Footer() {
                 <li key={s.id}>
                   <Link
                     href={`/services/${s.slug}`}
-                    className="hover:text-amber-300 transition-colors block truncate"
+                    className="hover:text-[#d9a184] transition-colors block truncate"
                     title={s.title}
                   >
                     {s.title}
@@ -87,30 +87,30 @@ export default function Footer() {
 
           {/* Column 4: Contact Details */}
           <div>
-            <h4 className="text-sm font-bold uppercase tracking-wider text-amber-400 mb-4">
+            <h4 className="text-sm font-bold uppercase tracking-wider text-[#c98a6b] mb-4">
               Contact Details
             </h4>
             <ul className="space-y-4 text-xs text-slate-400">
               <li className="flex items-start gap-3">
-                <MapPin className="w-4 h-4 text-amber-400 shrink-0 mt-0.5" />
+                <MapPin className="w-4 h-4 text-[#c98a6b] shrink-0 mt-0.5" />
                 <span>
                   44 Bendemeer Road, #04-1470, Singapore 330044
                 </span>
               </li>
               <li className="flex items-center gap-3">
-                <Phone className="w-4 h-4 text-amber-400 shrink-0" />
+                <Phone className="w-4 h-4 text-[#c98a6b] shrink-0" />
                 <a
                   href="tel:+6589845965"
-                  className="hover:text-amber-400 transition-colors"
+                  className="hover:text-[#c98a6b] transition-colors"
                 >
                   +65 8984 5965
                 </a>
               </li>
               <li className="flex items-center gap-3">
-                <Mail className="w-4 h-4 text-amber-400 shrink-0" />
+                <Mail className="w-4 h-4 text-[#c98a6b] shrink-0" />
                 <a
                   href="mailto:admin@cgmadvisorypteltd.com"
-                  className="text-amber-400 hover:underline font-medium"
+                  className="text-[#c98a6b] hover:underline font-medium"
                 >
                   admin@cgmadvisorypteltd.com
                 </a>
@@ -120,7 +120,7 @@ export default function Footer() {
             <div className="mt-6 pt-4 border-t border-slate-800">
               <Link
                 href="/book-consultation"
-                className="inline-flex items-center gap-2 text-xs font-bold text-amber-400 hover:text-amber-300"
+                className="inline-flex items-center gap-2 text-xs font-bold text-[#c98a6b] hover:text-[#d9a184]"
               >
                 <span>Request Consultation Email</span>
                 <ArrowRight className="w-3.5 h-3.5" />

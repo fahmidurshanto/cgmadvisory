@@ -39,7 +39,7 @@ export default function Header() {
           <Link href="/" className="flex items-center gap-3 group">
             <div className="relative flex items-center justify-center transition-transform group-hover:scale-102">
               <Image
-                src="/logo.jpg"
+                src="/logo.png"
                 alt="CGM Advisory Pte. Ltd."
                 width={160}
                 height={55}
@@ -55,7 +55,7 @@ export default function Header() {
               <Link
                 key={link.name}
                 href={link.href}
-                className="text-sm font-semibold text-slate-700 hover:text-amber-600 transition-colors"
+                className="text-sm font-semibold text-slate-700 hover:text-[#a05f43] transition-colors"
               >
                 {link.name}
               </Link>
@@ -66,10 +66,10 @@ export default function Header() {
           <div className="hidden md:flex items-center gap-4">
             <Link
               href="/book-consultation"
-              className="inline-flex items-center gap-2.5 px-5 py-2.5 rounded-full bg-gradient-to-r from-[#07162c] via-[#0b2545] to-[#134074] hover:from-[#0b2545] hover:to-[#1e56a0] text-white font-bold text-sm shadow-md hover:shadow-xl hover:-translate-y-0.5 border border-amber-500/30 transition-all duration-300 group"
+              className="inline-flex items-center gap-2.5 px-5 py-2.5 rounded-full bg-gradient-to-r from-[#04231e] via-[#063f36] to-[#0e6b57] hover:from-[#063f36] hover:to-[#12805f] text-white font-bold text-sm shadow-md hover:shadow-xl hover:-translate-y-0.5 border border-[#b87355]/30 transition-all duration-300 group"
             >
               <span>Book Consultation</span>
-              <div className="w-5 h-5 rounded-full bg-amber-400 text-slate-950 flex items-center justify-center transition-transform duration-300 group-hover:translate-x-0.5 group-hover:bg-amber-300 shadow-sm">
+              <div className="w-5 h-5 rounded-full bg-[#c98a6b] text-slate-950 flex items-center justify-center transition-transform duration-300 group-hover:translate-x-0.5 group-hover:bg-[#d9a184] shadow-sm">
                 <ArrowRight className="w-3 h-3" />
               </div>
             </Link>
@@ -108,7 +108,7 @@ export default function Header() {
                     <Link
                       href={link.href}
                       onClick={() => setMobileMenuOpen(false)}
-                      className="block px-3 py-2.5 rounded-xl text-base font-bold text-slate-800 hover:text-amber-600 hover:bg-slate-50 transition-colors"
+                      className="block px-3 py-2.5 rounded-xl text-base font-bold text-slate-800 hover:text-[#a05f43] hover:bg-slate-50 transition-colors"
                     >
                       {link.name}
                     </Link>
@@ -124,10 +124,10 @@ export default function Header() {
                   <Link
                     href="/book-consultation"
                     onClick={() => setMobileMenuOpen(false)}
-                    className="w-full flex items-center justify-center gap-2.5 px-4 py-3.5 rounded-xl bg-gradient-to-r from-[#07162c] via-[#0b2545] to-[#134074] hover:from-[#0b2545] hover:to-[#1e56a0] text-white font-bold text-sm shadow-md border border-amber-500/30 transition-all duration-300 group"
+                    className="w-full flex items-center justify-center gap-2.5 px-4 py-3.5 rounded-xl bg-gradient-to-r from-[#04231e] via-[#063f36] to-[#0e6b57] hover:from-[#063f36] hover:to-[#12805f] text-white font-bold text-sm shadow-md border border-[#b87355]/30 transition-all duration-300 group"
                   >
                     <span>Book Consultation</span>
-                    <ArrowRight className="w-4 h-4 text-amber-400 group-hover:translate-x-1 transition-transform" />
+                    <ArrowRight className="w-4 h-4 text-[#c98a6b] group-hover:translate-x-1 transition-transform" />
                   </Link>
                 </motion.div>
               </div>

@@ -74,18 +74,18 @@ export async function POST(request: Request) {
           <style>
             body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; background-color: #f1f5f9; margin: 0; padding: 24px; color: #0f172a; }
             .container { max-width: 600px; margin: 0 auto; background: #ffffff; border-radius: 16px; overflow: hidden; border: 1px solid #e2e8f0; box-shadow: 0 4px 12px rgba(0,0,0,0.05); }
-            .header { background: linear-gradient(135deg, #07162c 0%, #0b2545 100%); padding: 32px 24px; text-align: center; border-bottom: 3px solid #f59e0b; }
+            .header { background: linear-gradient(135deg, #04231e 0%, #063f36 100%); padding: 32px 24px; text-align: center; border-bottom: 3px solid #b87355; }
             .header h1 { margin: 0; color: #ffffff; font-size: 22px; font-weight: 800; letter-spacing: -0.5px; }
             .header p { margin: 6px 0 0; color: #cbd5e1; font-size: 13px; text-transform: uppercase; letter-spacing: 1px; }
             .content { padding: 32px 28px; }
             .badge { display: inline-block; background-color: #fef3c7; color: #92400e; padding: 4px 12px; border-radius: 9999px; font-size: 11px; font-weight: 700; text-transform: uppercase; margin-bottom: 20px; }
             .field-row { margin-bottom: 18px; border-bottom: 1px solid #f1f5f9; padding-bottom: 12px; }
             .field-label { font-size: 11px; font-weight: 800; text-transform: uppercase; color: #64748b; letter-spacing: 0.5px; margin-bottom: 4px; }
-            .field-value { font-size: 15px; font-weight: 600; color: #07162c; word-break: break-word; }
-            .message-box { background: #f8fafc; border-left: 4px solid #0b2545; padding: 16px; border-radius: 8px; margin-top: 20px; }
+            .field-value { font-size: 15px; font-weight: 600; color: #04231e; word-break: break-word; }
+            .message-box { background: #f8fafc; border-left: 4px solid #063f36; padding: 16px; border-radius: 8px; margin-top: 20px; }
             .message-text { font-size: 14px; line-height: 1.6; color: #334155; white-space: pre-wrap; }
-            .footer { background: #07162c; padding: 20px; text-align: center; font-size: 11px; color: #94a3b8; }
-            .footer a { color: #f59e0b; text-decoration: none; }
+            .footer { background: #04231e; padding: 20px; text-align: center; font-size: 11px; color: #94a3b8; }
+            .footer a { color: #b87355; text-decoration: none; }
           </style>
         </head>
         <body>
@@ -104,7 +104,7 @@ export async function POST(request: Request) {
 
               <div class="field-row">
                 <div class="field-label">Work Email</div>
-                <div class="field-value"><a href="mailto:${email}" style="color: #0b2545; text-decoration: underline;">${email}</a></div>
+                <div class="field-value"><a href="mailto:${email}" style="color: #063f36; text-decoration: underline;">${email}</a></div>
               </div>
 
               <div class="field-row">
@@ -123,7 +123,7 @@ export async function POST(request: Request) {
               </div>
 
               <div class="message-box">
-                <div class="field-label" style="color: #07162c; margin-bottom: 8px;">Detailed Client Requirements</div>
+                <div class="field-label" style="color: #04231e; margin-bottom: 8px;">Detailed Client Requirements</div>
                 <div class="message-text">${message}</div>
               </div>
 

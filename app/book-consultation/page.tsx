@@ -12,7 +12,7 @@ export default function BookConsultationPage() {
     <div className="bg-slate-50 min-h-screen py-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <span className="text-xs font-bold uppercase tracking-widest text-blue-600 block mb-2">
+          <span className="text-xs font-bold uppercase tracking-widest text-emerald-600 block mb-2">
             Direct Client Intake
           </span>
           <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-slate-900">
@@ -20,7 +20,7 @@ export default function BookConsultationPage() {
           </h1>
           <p className="mt-4 text-slate-600 text-base sm:text-lg">
             Let us know your requirements. Filled responses are securely routed directly to{" "}
-            <span className="text-blue-600 font-semibold">admin@cgmadvisorypteltd.com</span>.
+            <span className="text-emerald-600 font-semibold">admin@cgmadvisorypteltd.com</span>.
           </p>
         </div>
 
@@ -33,7 +33,7 @@ export default function BookConsultationPage() {
 
             <div className="space-y-4 text-sm text-slate-600">
               <div className="flex items-start gap-3">
-                <MapPin className="w-5 h-5 text-blue-600 shrink-0 mt-0.5" />
+                <MapPin className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                 <div>
                   <span className="font-semibold text-slate-900 block">Singapore Office</span>
                   <span>44 Bendemeer Road, #04-1470, Singapore 330044</span>
@@ -41,12 +41,12 @@ export default function BookConsultationPage() {
               </div>
 
               <div className="flex items-start gap-3">
-                <Mail className="w-5 h-5 text-blue-600 shrink-0 mt-0.5" />
+                <Mail className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                 <div>
                   <span className="font-semibold text-slate-900 block">Email Intake</span>
                   <a
                     href="mailto:admin@cgmadvisorypteltd.com"
-                    className="text-blue-600 hover:underline"
+                    className="text-emerald-600 hover:underline"
                   >
                     admin@cgmadvisorypteltd.com
                   </a>
@@ -54,12 +54,12 @@ export default function BookConsultationPage() {
               </div>
 
               <div className="flex items-start gap-3">
-                <Phone className="w-5 h-5 text-blue-600 shrink-0 mt-0.5" />
+                <Phone className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                 <div>
                   <span className="font-semibold text-slate-900 block">Direct Telephone</span>
                   <a
                     href="tel:+6589845965"
-                    className="text-slate-600 hover:text-blue-600 hover:underline transition-colors"
+                    className="text-slate-600 hover:text-emerald-600 hover:underline transition-colors"
                   >
                     +65 8984 5965
                   </a>
@@ -67,7 +67,7 @@ export default function BookConsultationPage() {
               </div>
 
               <div className="flex items-start gap-3">
-                <Clock className="w-5 h-5 text-blue-600 shrink-0 mt-0.5" />
+                <Clock className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                 <div>
                   <span className="font-semibold text-slate-900 block">Operating Hours</span>
                   <span>Monday – Friday: 9:00 AM – 6:00 PM SGT</span>
@@ -75,10 +75,10 @@ export default function BookConsultationPage() {
               </div>
             </div>
 
-            <div className="pt-4 border-t border-slate-100 bg-blue-50/70 p-4 rounded-xl">
+            <div className="pt-4 border-t border-slate-100 bg-emerald-50/70 p-4 rounded-xl">
               <div className="flex items-start gap-2.5">
-                <ShieldCheck className="w-5 h-5 text-blue-700 shrink-0 mt-0.5" />
-                <p className="text-xs text-blue-900 leading-relaxed">
+                <ShieldCheck className="w-5 h-5 text-emerald-700 shrink-0 mt-0.5" />
+                <p className="text-xs text-emerald-900 leading-relaxed">
                   All inquiries remain strictly confidential. Non-disclosure agreements (NDAs) can be executed upon request.
                 </p>
               </div>

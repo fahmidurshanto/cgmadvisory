@@ -22,7 +22,7 @@ const orbConfigs = [
     slug: "documentation-focus",
     shortLabel: "Documentation",
     subLabel: "Zero Friction",
-    color: "#024a86", // Deep Cobalt Navy
+    color: "#0a5c4d", // Deep Cobalt Navy
     accentColor: "#0284c7",
     glow: "rgba(2, 74, 134, 0.4)",
     position: "top-left",
@@ -70,8 +70,8 @@ const orbConfigs = [
     slug: "singapore-based-knowledge",
     shortLabel: "Singapore Hub",
     subLabel: "Local Mastery",
-    color: "#d97706", // Polished Amber Gold
-    accentColor: "#f59e0b",
+    color: "#a05f43", // Polished Amber Gold
+    accentColor: "#b87355",
     glow: "rgba(217, 119, 6, 0.4)",
     position: "bottom-right",
     icon: MapPin,
@@ -96,11 +96,11 @@ export default function WhyChooseSection() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-800 text-xs font-bold uppercase tracking-wider mb-4 shadow-sm">
-            <Sparkles className="w-3.5 h-3.5 text-amber-600" />
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#b87355]/10 border border-[#b87355]/30 text-[#6b3e2d] text-xs font-bold uppercase tracking-wider mb-4 shadow-sm">
+            <Sparkles className="w-3.5 h-3.5 text-[#a05f43]" />
             Strategic Differentiators
           </div>
-          <h2 className="text-3xl sm:text-5xl font-black tracking-tight text-[#07162c]">
+          <h2 className="text-3xl sm:text-5xl font-black tracking-tight text-[#04231e]">
             Why Choose CGM Advisory
           </h2>
           <p className="mt-4 text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
@@ -154,7 +154,7 @@ export default function WhyChooseSection() {
               <span className="text-sm sm:text-base font-extrabold tracking-tight leading-tight">
                 {orbConfigs[0].shortLabel}
               </span>
-              <span className="text-[10px] text-blue-200 mt-0.5 font-medium">
+              <span className="text-[10px] text-emerald-200 mt-0.5 font-medium">
                 {orbConfigs[0].subLabel}
               </span>
             </motion.button>
@@ -232,7 +232,7 @@ export default function WhyChooseSection() {
               <span className="text-sm sm:text-base font-extrabold tracking-tight leading-tight">
                 {orbConfigs[3].shortLabel}
               </span>
-              <span className="text-[10px] text-amber-100 mt-0.5 font-medium">
+              <span className="text-[10px] text-[#f3ddd2] mt-0.5 font-medium">
                 {orbConfigs[3].subLabel}
               </span>
             </motion.button>
@@ -254,7 +254,7 @@ export default function WhyChooseSection() {
                   className="pl-5 border-l-4 space-y-2"
                   style={{ borderColor: activeOrb.color }}
                 >
-                  <h3 className="text-2xl sm:text-3xl font-black text-[#07162c] tracking-tight leading-snug">
+                  <h3 className="text-2xl sm:text-3xl font-black text-[#04231e] tracking-tight leading-snug">
                     {activePillar.title}
                   </h3>
                   <p className="text-sm sm:text-base text-slate-600 leading-relaxed font-normal">
@@ -276,7 +276,7 @@ export default function WhyChooseSection() {
 
                 {/* Our Solutions / Pillars Sub-List (Exact Kroll Sub-Section) */}
                 <div className="pt-6 border-t border-slate-200/80">
-                  <h4 className="text-xs font-black uppercase tracking-widest text-[#07162c] mb-4">
+                  <h4 className="text-xs font-black uppercase tracking-widest text-[#04231e] mb-4">
                     Our Deliverables &amp; Solutions
                   </h4>
 
@@ -294,7 +294,7 @@ export default function WhyChooseSection() {
                           }`}
                         >
                           <div className="flex items-center justify-between mb-1.5">
-                            <span className="text-xs font-bold text-[#07162c]">
+                            <span className="text-xs font-bold text-[#04231e]">
                               {sol.title}
                             </span>
                             <ChevronRight 
