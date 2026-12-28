@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { motion } from "framer-motion";
 import { SERVICES } from "@/data/content";
 import { 
@@ -27,6 +28,19 @@ const iconMap: Record<string, React.ElementType> = {
   PieChart,
   Receipt,
   CalendarCheck,
+};
+
+
+const serviceImageMap: Record<string, string> = {
+  "business-advisory": "/services/business-advisory-client.jpg",
+  "legal-advisory-documentation-support": "/slides/service-2-legal-advisory.jpg",
+  "corporate-secretarial-services": "/slides/service-3-corporate-secretarial.png",
+  "corporate-structuring-incorporation": "/slides/service-4-corporate-structuring.jpg",
+  "corporate-finance-advisory": "/services/corporate-finance-client.jpg",
+  "fundraising-capital-structuring": "/services/fundraising-client.jpg",
+  "valuation-advisory": "/services/valuation-client.jpg",
+  "tax-coordination": "/services/tax-coordination-client.jpg",
+  "event-planning-management": "/slides/service-9-event-management.jpg",
 };
 
 export default function ServicesPage() {
@@ -114,6 +128,9 @@ export default function ServicesPage() {
                         className="group flex flex-col justify-between h-full p-8 rounded-3xl bg-white border border-slate-200/90 hover:border-[#c98a6b] hover:shadow-2xl transition-all duration-300 shadow-sm"
                       >
                         <div className="space-y-4">
+                          <div className="relative aspect-[16/10] rounded-2xl overflow-hidden bg-[#eef6f3]">
+                            <Image src={serviceImageMap[service.slug]} alt={service.title} fill className="object-contain object-center" />
+                          </div>
                           <div className="flex items-center justify-between">
                             {/* Icon box themed with executive navy & amber highlight on hover */}
                             <div className="w-12 h-12 rounded-2xl bg-slate-100 text-[#04231e] flex items-center justify-center group-hover:bg-[#04231e] group-hover:text-[#c98a6b] transition-colors shadow-xs">

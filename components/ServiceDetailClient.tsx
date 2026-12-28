@@ -62,7 +62,7 @@ export default function ServiceDetailClient({ service, media }: Props) {
         </motion.div>
 
         {/* Sophisticated Dual Gradient Overlays for High Legibility */}
-        <div className="absolute inset-0 bg-gradient-to-r from-[#04231e]/95 via-[#063f36]/90 to-[#04231e]/85" />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#04231e]/90 via-[#063f36]/65 to-[#04231e]/35" />
         <div className="absolute inset-0 bg-gradient-to-t from-[#04231e] via-transparent to-transparent pointer-events-none" />
 
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
