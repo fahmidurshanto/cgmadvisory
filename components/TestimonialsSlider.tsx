@@ -27,7 +27,13 @@ export default function TestimonialsSlider() {
     return () => window.removeEventListener("resize", handleResize);
   }, []);
 
-  const total = TESTIMONIALS.length;
+  // Reviewers with a profile picture first, then those without.
+  // Filtering twice keeps the original order within each group (stable).
+  const sortedTestimonials = [
+    ...TESTIMONIALS.filter((testimonial) => testimonial.avatar),
+    ...TESTIMONIALS.filter((testimonial) => !testimonial.avatar),
+  ];
+  const total = sortedTestimonials.length;
 
   const handleNext = () => {
     setDirection(1);
@@ -43,7 +49,7 @@ export default function TestimonialsSlider() {
   const visibleTestimonials = [];
   for (let i = 0; i < itemsPerPage; i++) {
     const index = (startIndex + i) % total;
-    visibleTestimonials.push(TESTIMONIALS[index]);
+    visibleTestimonials.push(sortedTestimonials[index]);
   }
 
   return (
