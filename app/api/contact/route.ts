@@ -1,18 +1,6 @@
 import { NextResponse } from "next/server";
 import nodemailer from "nodemailer";
 
-// GET: Diagnostic endpoint — visit /api/contact in browser to check env vars
-export async function GET() {
-  return NextResponse.json({
-    smtp_host: process.env.SMTP_HOST || "(not set)",
-    smtp_port: process.env.SMTP_PORT || "(not set)",
-    smtp_secure: process.env.SMTP_SECURE || "(not set)",
-    smtp_user: process.env.SMTP_USER || "(not set)",
-    smtp_password_set: !!process.env.SMTP_PASSWORD,
-    smtp_password_length: process.env.SMTP_PASSWORD ? process.env.SMTP_PASSWORD.length : 0,
-    contact_email: process.env.CONTACT_NOTIFICATION_EMAIL || "(not set)",
-  });
-}
 export async function POST(request: Request) {
   try {
     const body = await request.json();
