@@ -1,0 +1,113 @@
+name: CI/CD - Deploy to Webuzo
+
+# Push to main -> build -> deploy the Next.js standalone bundle to the
+# Webuzo Node.js app over SSH/rsync, then restart it (Passenger).
+#
+# Required GitHub repository secrets (Settings > Secrets and variables >
+# Actions). Never commit real values to the repo:
+#   WEBUZO_HOST      Server hostname or IP, e.g. server.example.com
+#   WEBUZO_USER      Webuzo/cPanel account username
+#   WEBUZO_SSH_KEY   Private SSH key whose public half is authorized on
+#                    the Webuzo account (SSH access must be enabled)
+#   WEBUZO_APP_PATH  Absolute path of the Node app root on the server,
+#                    e.g. /home/<user>/cgmadvisory
+# Optional:
+#   WEBUZO_PORT      SSH port (defaults to 22)
+#
+# App environment variables (SMTP_HOST, SMTP_PORT, SMTP_SECURE, SMTP_USER,
+# SMTP_PASSWORD, CONTACT_NOTIFICATION_EMAIL) stay in the Webuzo Node app
+# settings / server .env - this workflow never overwrites them.
+# The Webuzo Node app startup file must be server.js and its Node version
+# 20.9+ (22 LTS recommended). Do not set PORT manually; Webuzo supplies it.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-webuzo
+  cancel-in-progress: false
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    environment: production
+    steps:
+      - name: Check out code
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Lint (non-blocking, pre-existing warnings)
+        run: npm run lint
+        continue-on-error: true
+
+      - name: Build (Next.js standalone)
+        run: npm run build
+
+      - name: Assemble standalone bundle
+        run: |
+          cp -r public .next/standalone/public
+          mkdir -p .next/standalone/.next
+          cp -r .next/static .next/standalone/.next/static
+          test -f .next/standalone/server.js
+
+      - name: Check deploy secrets are present
+        env:
+          WEBUZO_HOST: ${{ secrets.WEBUZO_HOST }}
+          WEBUZO_USER: ${{ secrets.WEBUZO_USER }}
+          WEBUZO_SSH_KEY: ${{ secrets.WEBUZO_SSH_KEY }}
+          WEBUZO_APP_PATH: ${{ secrets.WEBUZO_APP_PATH }}
+        run: |
+          missing=0
+          for name in WEBUZO_HOST WEBUZO_USER WEBUZO_SSH_KEY WEBUZO_APP_PATH; do
+            if [ -z "${!name}" ]; then
+              echo "::error::Missing GitHub secret: $name"
+              missing=1
+            fi
+          done
+          exit $missing
+
+      - name: Set up SSH
+        env:
+          WEBUZO_HOST: ${{ secrets.WEBUZO_HOST }}
+          WEBUZO_PORT: ${{ secrets.WEBUZO_PORT }}
+          WEBUZO_SSH_KEY: ${{ secrets.WEBUZO_SSH_KEY }}
+        run: |
+          mkdir -p ~/.ssh
+          printf '%s\n' "$WEBUZO_SSH_KEY" > ~/.ssh/webuzo_key
+          chmod 600 ~/.ssh/webuzo_key
+          ssh-keyscan -p "${WEBUZO_PORT:-22}" "$WEBUZO_HOST" >> ~/.ssh/known_hosts
+
+      - name: Deploy bundle to Webuzo (rsync)
+        env:
+          WEBUZO_HOST: ${{ secrets.WEBUZO_HOST }}
+          WEBUZO_USER: ${{ secrets.WEBUZO_USER }}
+          WEBUZO_PORT: ${{ secrets.WEBUZO_PORT }}
+          WEBUZO_APP_PATH: ${{ secrets.WEBUZO_APP_PATH }}
+        run: |
+          rsync -az --delete \
+            --exclude '.env' --exclude '.env.*' \
+            --exclude 'tmp/' --exclude 'logs/' --exclude 'node_modules/.cache/' \
+            -e "ssh -i ~/.ssh/webuzo_key -p ${WEBUZO_PORT:-22}" \
+            .next/standalone/ \
+            "$WEBUZO_USER@$WEBUZO_HOST:$WEBUZO_APP_PATH/"
+
+      - name: Restart Webuzo Node app (Passenger)
+        env:
+          WEBUZO_HOST: ${{ secrets.WEBUZO_HOST }}
+          WEBUZO_USER: ${{ secrets.WEBUZO_USER }}
+          WEBUZO_PORT: ${{ secrets.WEBUZO_PORT }}
+          WEBUZO_APP_PATH: ${{ secrets.WEBUZO_APP_PATH }}
+        run: |
+          ssh -i ~/.ssh/webuzo_key -p "${WEBUZO_PORT:-22}" \
+            "$WEBUZO_USER@$WEBUZO_HOST" \
+            "mkdir -p '$WEBUZO_APP_PATH/tmp' && touch '$WEBUZO_APP_PATH/tmp/restart.txt' && echo Restart triggered"
