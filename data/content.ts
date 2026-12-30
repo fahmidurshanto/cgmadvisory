@@ -416,7 +416,7 @@ export const TESTIMONIALS: TestimonialItem[] = [
     company: "Apex Nexus Logistics Pte. Ltd.",
     quote: "CGM Advisory overhauled our commercial agreements and corporate secretarial framework. Having our documentation backed by qualified solicitors while receiving strategic business guidance gave our board complete confidence.",
     service: "Legal Advisory & Corporate Secretarial",
-    avatar: "/avatars/review-marcus-tan.jpg",
+    avatar: "/avatars/review-marcus-tan-v2.jpg",
   },
   {
     id: 2,
@@ -425,7 +425,7 @@ export const TESTIMONIALS: TestimonialItem[] = [
     company: "Vanguard Tech Innovations Pte. Ltd.",
     quote: "Expanding our technology company into Singapore was effortless thanks to CGM. They handled our incorporation, tax coordination, and founders' agreements seamlessly in record time.",
     service: "Corporate Structuring & Incorporation",
-    avatar: "/avatars/review-cheryl-neo.jpg",
+    avatar: "/avatars/review-cheryl-neo-v2.jpg",
   },
   {
     id: 3,
@@ -434,7 +434,7 @@ export const TESTIMONIALS: TestimonialItem[] = [
     company: "OmniHealth Asia Group",
     quote: "The corporate finance advisory and cash flow modeling prepared by CGM Advisory proved instrumental in securing our Series A debt facility. Their team is analytical, prompt, and thoroughly professional.",
     service: "Corporate Finance Advisory",
-    avatar: "/avatars/review-david-lim.jpg",
+    avatar: "/avatars/review-david-lim-v2.jpg",
   },
   {
     id: 4,
@@ -443,7 +443,7 @@ export const TESTIMONIALS: TestimonialItem[] = [
     company: "GreenScale Biopharma Pte. Ltd.",
     quote: "From our high-stakes AGM to our regional product launch, CGM’s event planning division executed every detail with military precision. Outstanding coordination and executive-level hospitality.",
     service: "Event Planning & Management",
-    avatar: "/avatars/review-fiona-teo.jpg",
+    avatar: "/avatars/review-fiona-teo-v2.jpg",
   },
   {
     id: 5,
@@ -452,7 +452,7 @@ export const TESTIMONIALS: TestimonialItem[] = [
     company: "Sora Automation (Singapore) Pte. Ltd.",
     quote: "Finding an advisory firm that provides business consultancy, solicitor-backed documentation, and corporate secretarial all under one roof saved us tens of thousands in disjointed agency fees.",
     service: "Business Advisory & Documentation",
-    avatar: "/avatars/review-wei-lun-koh.jpg",
+    avatar: "/avatars/review-wei-lun-koh-v2.jpg",
   },
   {
     id: 6,
@@ -461,7 +461,7 @@ export const TESTIMONIALS: TestimonialItem[] = [
     company: "FinVertex Solutions Pte. Ltd.",
     quote: "The valuation advisory service delivered by CGM Advisory was grounded in rigorous empirical data. It formed the bedrock of our cross-border joint venture negotiations with regional partners.",
     service: "Valuation Advisory",
-    avatar: "/avatars/review-rajesh-nair.jpg",
+    avatar: "/avatars/review-rajesh-nair-v2.jpg",
   },
   {
     id: 7,
@@ -515,7 +515,7 @@ export const TESTIMONIALS: TestimonialItem[] = [
     company: "Khoo Lifestyle Collective Pte. Ltd.",
     quote: "As a fast-scaling SME, we needed guidance on corporate structure and trademark licensing. CGM provided clear, accessible advice without unnecessary jargon. A true partner.",
     service: "Business Advisory",
-    avatar: "/avatars/review-grace-khoo.jpg",
+    avatar: "/avatars/review-grace-khoo-v2.jpg",
   }
 ];
 
