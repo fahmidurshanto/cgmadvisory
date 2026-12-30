@@ -1,7 +1,7 @@
 name: CI/CD - Deploy to Webuzo
 
 # Push to main -> build -> deploy the Next.js standalone bundle to the
-# Webuzo Node.js app over SSH/rsync, then restart it (Passenger).
+# Webuzo Node.js app over SSH (tar + scp; server has no rsync), then restart it (Passenger).
 #
 # Required GitHub repository secrets (Settings > Secrets and variables >
 # Actions). Never commit real values to the repo:
@@ -87,19 +87,21 @@ jobs:
           chmod 600 ~/.ssh/webuzo_key
           ssh-keyscan -p "${WEBUZO_PORT:-22}" "$WEBUZO_HOST" >> ~/.ssh/known_hosts
 
-      - name: Deploy bundle to Webuzo (rsync)
+      - name: Deploy bundle to Webuzo (tar + scp)
         env:
           WEBUZO_HOST: ${{ secrets.WEBUZO_HOST }}
           WEBUZO_USER: ${{ secrets.WEBUZO_USER }}
           WEBUZO_PORT: ${{ secrets.WEBUZO_PORT }}
           WEBUZO_APP_PATH: ${{ secrets.WEBUZO_APP_PATH }}
         run: |
-          rsync -az --delete \
-            --exclude '.env' --exclude '.env.*' \
-            --exclude 'tmp/' --exclude 'logs/' --exclude 'node_modules/.cache/' \
-            -e "ssh -i ~/.ssh/webuzo_key -p ${WEBUZO_PORT:-22}" \
-            .next/standalone/ \
-            "$WEBUZO_USER@$WEBUZO_HOST:$WEBUZO_APP_PATH/"
+          # Server has no rsync: pack the bundle, scp it over, extract remotely.
+          tar -czf /tmp/cgm-bundle.tgz -C .next/standalone .
+          scp -i ~/.ssh/webuzo_key -P "${WEBUZO_PORT:-22}" \
+            /tmp/cgm-bundle.tgz \
+            "$WEBUZO_USER@$WEBUZO_HOST:$WEBUZO_APP_PATH/.deploy-bundle.tgz"
+          ssh -i ~/.ssh/webuzo_key -p "${WEBUZO_PORT:-22}" \
+            "$WEBUZO_USER@$WEBUZO_HOST" \
+            "cd '$WEBUZO_APP_PATH' && test -f .deploy-bundle.tgz && find . -mindepth 1 -maxdepth 1 ! -name '.env' ! -name '.env.*' ! -name 'tmp' ! -name 'logs' ! -name '.deploy-bundle.tgz' -exec rm -rf {} + && tar -xzf .deploy-bundle.tgz && rm -f .deploy-bundle.tgz && test -f server.js && echo Bundle deployed"
 
       - name: Restart Webuzo Node app (Passenger)
         env:
