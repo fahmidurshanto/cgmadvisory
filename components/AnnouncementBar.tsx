@@ -8,7 +8,7 @@ export default function AnnouncementBar() {
     <span className="inline-flex items-center text-xs sm:text-sm tracking-tight whitespace-nowrap mx-8">
       <span className="font-extrabold text-[#04231e]">CGM Advisory Pte. Ltd.</span>
       <span className="text-slate-400 font-light mx-2">—</span>
-      <span className="text-[#0a5c4d] font-medium">Strategic Business &amp; Legal Solutions for a Changing World</span>
+      <span className="text-[#0a5c4d] font-medium">Trust. Strategy. Success.</span>
       <span className="text-[#b87355] font-bold ml-6 mr-2">✦</span>
       <span className="text-slate-600 font-normal">Singapore Headquarters · Solicitor-Backed Legal Documentation · Corporate Secretarial · Commercial Event Management</span>
     </span>
